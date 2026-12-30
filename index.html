@@ -1,0 +1,3760 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>НЕБО — батутный центр в Арзамасе | Бронирование, цены, день рождения</title>
+<meta name="description" content="Батутный центр «НЕБО» в Арзамасе: 16 батутов, поролоновая яма, лабиринт, тренировки с инструктором и комната для праздников. Онлайн-бронирование, цены с 01.01.2027.">
+<meta name="theme-color" content="#0b1e33">
+<link rel="canonical" href="https://nebo-arzamas.ru/">
+<meta property="og:title" content="НЕБО — батутный центр в Арзамасе">
+<meta property="og:description" content="16 батутов, поролоновая яма, лабиринт и праздники. Бронируйте онлайн.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%233b8fd6'/%3E%3Cpath d='M22.5 19.5v13.2M41.5 19.5v13.2' stroke='%23f4f9fe' stroke-width='6.4' stroke-linecap='round'/%3E%3Crect x='15.6' y='30.2' width='32.8' height='6' rx='3' fill='%23ffc768'/%3E%3Ccircle cx='32' cy='13.4' r='3.6' fill='%23ffc768'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.pexels.com">
+<link rel="preconnect" href="https://wsrv.nl">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800;900&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preload" as="image" href="https://images.pexels.com/photos/6571947/pexels-photo-6571947.jpeg?auto=compress&cs=tinysrgb&w=1300">
+<style>
+/* ===================== TOKENS ===================== */
+:root{
+  --ink:#0b1e33; --ink2:#153454; --ink3:#24507c;
+  --bg:#eaf2fa; --surface:#f4f9fe; --surface2:#dbe8f5;
+  --text:#0f2438; --muted:#526b86; --line:rgba(15,36,56,.12);
+  --sky:#3b8fd6; --sky2:#1f6cb0; --sky3:#93c8ee;
+  --sun:#ffc768; --sun2:#efa63a; --neon:#7b5cff; --pink:#ff7ab8;
+  --danger:#b63f3f; --ok:#2f8f6b;
+  --r:26px; --w:1160px; --hh:84px;
+  --ease:cubic-bezier(.22,.8,.2,1);
+  --app-h:100vh; --app-w:100vw;
+  --shadow:0 26px 70px rgba(11,30,51,.18);
+  --shadow-sm:0 12px 30px rgba(11,30,51,.10);
+  --f1:'Unbounded',system-ui,-apple-system,Segoe UI,sans-serif;
+  --f2:'Montserrat',system-ui,-apple-system,Segoe UI,sans-serif;
+  --marquee-dur:22s; --rail:0px;
+}
+@media(max-width:640px){:root{--hh:70px;}}
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--f2); color:var(--text); background:var(--bg);
+  font-size:16px; line-height:1.55; overflow-x:hidden;
+  padding-top:var(--hh); -webkit-font-smoothing:antialiased;
+}
+body.no-scroll{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+h1,h2,h3,h4{font-family:var(--f1);font-weight:800;line-height:1.1;letter-spacing:-.01em}
+h2{font-size:clamp(24px,3.4vw,38px)}
+h3{font-size:clamp(18px,2vw,22px)}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:10px}
+.wrap{width:min(var(--w),calc(100% - 40px));margin:0 auto}
+@media(max-width:640px){.wrap{width:calc(100% - 28px)}}
+
+/* ===================== BACKGROUND ===================== */
+.bg-decor{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.bg-blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:.35}
+.bg-blob--1{width:420px;height:420px;background:radial-gradient(circle,var(--sky3),transparent 70%);top:-120px;left:-100px}
+.bg-blob--2{width:380px;height:380px;background:radial-gradient(circle,var(--neon),transparent 70%);bottom:-120px;right:-80px;opacity:.22}
+.bg-blob--3{width:300px;height:300px;background:radial-gradient(circle,var(--sun),transparent 70%);top:44%;right:12%;opacity:.18}
+
+/* ===================== SIDE ART ===================== */
+.side-art{display:none}
+@media(min-width:1340px){
+  .side-art{display:block;position:fixed;top:var(--hh);bottom:0;width:72px;z-index:60;overflow:hidden;pointer-events:none}
+  .side-art--l{left:0}
+  .side-art--r{right:0}
+  .rail-track{transform:translate3d(0,var(--rail),0);will-change:transform}
+  .rail-seq{display:flex;flex-direction:column;gap:96px;padding-bottom:96px;align-items:center}
+  .rail-word{
+    writing-mode:vertical-rl;transform:rotate(180deg);
+    font-family:var(--f1);font-size:11.5px;font-weight:700;letter-spacing:.36em;
+    text-transform:uppercase;color:var(--ink3);opacity:.42;white-space:nowrap;
+    transition:opacity .5s var(--ease),transform .5s var(--ease);
+  }
+  .side-art.is-hot .rail-word{opacity:.85;transform:rotate(180deg) scale(1.06)}
+}
+
+/* ===================== HEADER ===================== */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:90;height:var(--hh);display:flex;align-items:center;
+  background:rgba(234,242,250,.78);backdrop-filter:blur(14px) saturate(1.2);
+  border-bottom:1px solid transparent;transition:background .3s var(--ease),border-color .3s var(--ease),box-shadow .3s var(--ease)}
+.hdr.is-stuck{background:rgba(244,249,254,.94);border-bottom-color:var(--line);box-shadow:0 10px 30px rgba(11,30,51,.08)}
+.hdr-in{width:min(var(--w),calc(100% - 40px));margin:0 auto;display:flex;align-items:center;gap:18px}
+.logo{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+.logo-mark{width:44px;height:44px;flex:0 0 auto;filter:drop-shadow(0 8px 18px rgba(43,116,190,.28))}
+.logo-txt{display:flex;flex-direction:column;line-height:1}
+.logo-txt b{font-family:var(--f1);font-size:19px;font-weight:900;letter-spacing:.04em;color:var(--ink)}
+.logo-txt i{font-style:normal;font-size:10px;font-weight:600;letter-spacing:.04em;color:var(--muted);text-transform:uppercase;margin-top:3px}
+.nav{display:flex;align-items:center;gap:4px;margin-left:auto}
+.nav a{position:relative;padding:9px 12px;border-radius:12px;font-size:14px;font-weight:600;color:var(--ink2);transition:color .25s var(--ease),background .25s var(--ease)}
+.nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:2px;border-radius:2px;background:var(--sky);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav a:hover{color:var(--ink);background:rgba(59,143,214,.10)}
+.nav a:hover::after,.nav a.is-active::after{transform:scaleX(1)}
+.hdr-right{display:flex;align-items:center;gap:12px;flex:0 0 auto}
+.open-chip{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;font-size:12.5px;font-weight:700;background:rgba(47,143,107,.12);color:var(--ok);white-space:nowrap}
+.open-chip i{font-size:6px}
+.open-chip.is-closed{background:rgba(182,63,63,.12);color:var(--danger)}
+.hdr-tel{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--ink);white-space:nowrap}
+.hdr-tel i{color:var(--sky2)}
+.hdr-tel:hover{color:var(--sky2)}
+.nav-toggle{display:none;width:44px;height:44px;border-radius:14px;background:var(--surface2);color:var(--ink);font-size:18px;align-items:center;justify-content:center}
+@media(max-width:1100px){
+  .nav{position:fixed;top:var(--hh);left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;
+    padding:14px 20px 22px;background:var(--surface);border-bottom:1px solid var(--line);
+    box-shadow:0 18px 40px rgba(11,30,51,.14);
+    transform:translate3d(0,-14px,0);opacity:0;pointer-events:none;transition:transform .3s var(--ease),opacity .3s var(--ease)}
+  .nav.is-open{transform:none;opacity:1;pointer-events:auto}
+  .nav a{padding:14px 12px;font-size:16px}
+  .nav a::after{display:none}
+  .nav-toggle{display:inline-flex}
+  .hdr-tel{display:none}
+}
+@media(max-width:820px){.open-chip{display:none}}
+@media(max-width:520px){.btn-hdr{display:none}.logo-txt i{display:none}.logo-mark{width:40px;height:40px}}
+
+/* ===================== BUTTONS ===================== */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:13px 22px;border-radius:16px;font-weight:700;font-size:15px;
+  background:linear-gradient(135deg,var(--sky),var(--sky2));color:#f4f9fe;
+  box-shadow:0 12px 26px rgba(31,108,176,.28);
+  transition:transform .25s var(--ease),box-shadow .25s var(--ease),opacity .25s var(--ease);
+  position:relative;overflow:hidden;isolation:isolate;
+}
+.btn::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(135deg,var(--sky2),var(--ink3));opacity:0;transition:opacity .3s var(--ease)}
+.btn:hover{transform:translate3d(0,-2px,0);box-shadow:0 18px 34px rgba(31,108,176,.34)}
+.btn:hover::after{opacity:1}
+.btn:active{transform:translate3d(0,0,0)}
+.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
+.btn-ghost{background:transparent;color:var(--ink);box-shadow:none;border:1.6px solid rgba(15,36,56,.18)}
+.btn-ghost::after{background:rgba(59,143,214,.12);opacity:0}
+.btn-ghost:hover{box-shadow:0 10px 24px rgba(11,30,51,.08);border-color:rgba(59,143,214,.5)}
+.btn-ghost:hover::after{opacity:1}
+.btn-link{background:none;box-shadow:none;color:var(--sky2);padding:13px 6px}
+.btn-link::after{display:none}
+.btn-link:hover{box-shadow:none;color:var(--ink)}
+.btn-lg{padding:16px 28px;font-size:16px;border-radius:18px}
+.btn-sm{padding:9px 14px;font-size:13.5px;border-radius:12px}
+.btn-block{width:100%}
+.btn-sun{background:linear-gradient(135deg,var(--sun),var(--sun2));color:#3a2508;box-shadow:0 12px 26px rgba(239,166,58,.32)}
+.btn-danger{background:linear-gradient(135deg,#c95858,#b63f3f);box-shadow:0 12px 26px rgba(182,63,63,.28)}
+.link-btn{background:none;font-weight:700;font-size:14px;color:var(--sky2);padding:8px 4px;border-radius:8px}
+.link-btn:hover{color:var(--ink);text-decoration:underline}
+.icon-btn{width:40px;height:40px;border-radius:13px;display:inline-flex;align-items:center;justify-content:center;
+  background:var(--surface2);color:var(--ink);font-size:16px;transition:background .25s var(--ease),transform .25s var(--ease)}
+.icon-btn:hover{background:#c9dcee;transform:rotate(90deg)}
+
+/* ===================== SECTION COMMON ===================== */
+main[hidden]{display:none}
+.sec{padding:clamp(46px,6vw,86px) 0}
+.sec + .sec{padding-top:0}
+.sec-head{max-width:720px;margin-bottom:26px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--sky2);margin-bottom:12px}
+.eyebrow i{font-size:10px}
+.sec-head p{color:var(--muted);margin-top:12px;font-size:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow-sm)}
+
+/* ===================== HERO ===================== */
+.hero{padding:clamp(26px,3.6vw,44px) 0 clamp(20px,3vw,34px)}
+.hero-in{width:min(var(--w),calc(100% - 40px));margin:0 auto;display:grid;grid-template-columns:1.02fr 1fr;gap:clamp(24px,4vw,52px);align-items:center}
+.hero-brand{display:flex;align-items:center;gap:16px;margin-bottom:14px;flex-wrap:wrap}
+.hero-logo{width:clamp(72px,8.5vw,102px);height:auto;animation:logoFloat 7s ease-in-out infinite}
+@keyframes logoFloat{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-10px,0)}}
+.hb-pill{display:inline-flex;align-items:center;gap:10px;padding:9px 16px;border-radius:999px;
+  background:rgba(255,199,104,.18);border:1px solid rgba(239,166,58,.4);font-size:13px;font-weight:700;color:#7a5008}
+.hb-pill b{font-family:var(--f1);font-size:14px;color:#5d3c04}
+.hero h1{font-size:clamp(30px,4.6vw,54px);margin-bottom:16px}
+.hero h1 span{color:var(--sky2)}
+.hero-lead{color:var(--muted);font-size:clamp(15px,1.4vw,17px);max-width:540px;margin-bottom:22px}
+.hero-chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.hero-chips span{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:14px;background:var(--surface);
+  border:1px solid var(--line);font-size:13.5px;font-weight:600;color:var(--ink2)}
+.hero-chips i{color:var(--sky2);font-size:13px}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:28px}
+.hero-stats{display:flex;gap:clamp(18px,4vw,44px)}
+.hero-stats div{display:flex;flex-direction:column;gap:2px}
+.hero-stats b{font-family:var(--f1);font-size:clamp(22px,2.6vw,30px);color:var(--ink)}
+.hero-stats span{font-size:12.5px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.hero-photo{position:relative;isolation:isolate}
+.hp-aura{position:absolute;inset:-8%;z-index:-1;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(123,92,255,.75),transparent 60%),radial-gradient(circle at 70% 70%,rgba(59,143,214,.75),transparent 60%),radial-gradient(circle at 50% 20%,rgba(255,199,104,.6),transparent 62%);
+  filter:blur(46px) saturate(1.25);opacity:.46;animation:auraBreath 16s ease-in-out infinite}
+@keyframes auraBreath{0%,100%{transform:scale(1);opacity:.42}50%{transform:scale(1.07);opacity:.56}}
+.hp-grid{display:grid;grid-template-columns:1.55fr 1fr;grid-template-rows:1fr 1fr;gap:12px;aspect-ratio:1/.92}
+.hp-main{grid-row:1/3;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hp-cell{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.hp-grid figure{position:relative;background:linear-gradient(135deg,#17395c,#0c2540)}
+.hp-grid img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s var(--ease)}
+.hp-grid img.ph-ready{opacity:1}
+.hp-tag{position:absolute;left:14px;bottom:14px;padding:9px 14px;border-radius:999px;background:rgba(11,30,51,.78);
+  color:#eaf3fb;font-size:12.5px;font-weight:700;backdrop-filter:blur(6px)}
+.hp-seal{position:absolute;right:-6px;top:-10px;display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:16px;
+  background:linear-gradient(135deg,#f6fbf7,#e3f1ea);border:1px solid rgba(47,143,107,.4);color:#256b52;font-weight:800;font-size:13px;
+  box-shadow:var(--shadow-sm);transform:rotate(-3deg)}
+@media(max-width:980px){
+  .hero-in{grid-template-columns:1fr;gap:30px}
+  .hero-photo{order:-1}
+  .hp-grid{aspect-ratio:1/.78}
+}
+@media(max-width:560px){
+  .hero-cta{gap:10px}
+  .hero-cta .btn{flex:1 1 100%}
+  .hero-stats{gap:20px;justify-content:space-between}
+  .hp-seal{right:4px;top:-8px;font-size:12px;padding:9px 13px}
+}
+
+/* ===================== MARQUEE ===================== */
+.marquee{position:relative;overflow:hidden;padding:14px 0;background:linear-gradient(90deg,var(--ink),var(--ink2) 50%,var(--ink));
+  border-top:1px solid rgba(147,200,238,.25);border-bottom:1px solid rgba(147,200,238,.25)}
+.marquee-track{display:flex;width:max-content;animation:marq var(--marquee-dur) linear infinite;will-change:transform}
+@keyframes marq{to{transform:translate3d(-50%,0,0)}}
+.marquee-seq{display:flex;align-items:center;flex:0 0 auto}
+.mq-item{display:inline-flex;align-items:center;gap:14px;padding:0 34px;white-space:nowrap;
+  font-family:var(--f1);font-size:clamp(13px,1.5vw,17px);font-weight:700;letter-spacing:.04em;color:#dceaf7}
+.mq-item i{font-size:9px;color:var(--sky3)}
+.mq-item--hot{color:var(--sun)}
+.mq-item--hot i{color:var(--sun)}
+
+/* ===================== ABOUT ===================== */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,3vw,40px);align-items:center}
+.about-media{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.about-media figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow-sm);background:linear-gradient(135deg,#17395c,#0c2540);aspect-ratio:1/.92}
+.about-media figure:first-child{grid-column:1/3;aspect-ratio:16/9}
+.about-media img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s var(--ease)}
+.about-media img.ph-ready{opacity:1}
+.about-list{display:grid;gap:12px;margin-top:22px}
+.about-list li{display:flex;gap:12px;align-items:flex-start;list-style:none;font-size:15px;color:var(--ink2)}
+.about-list i{color:var(--sky2);margin-top:4px;font-size:14px}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr}}
+
+/* ===================== FORMATS ===================== */
+.fmt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.fmt{display:flex;flex-direction:column;overflow:hidden;border-radius:24px;background:var(--surface);border:1px solid var(--line);
+  box-shadow:var(--shadow-sm);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.fmt:hover{transform:translate3d(0,-6px,0);box-shadow:var(--shadow)}
+.fmt-ph{position:relative;aspect-ratio:16/10;background:linear-gradient(135deg,#17395c,#0c2540);overflow:hidden}
+.fmt-ph img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s var(--ease),transform .6s var(--ease)}
+.fmt-ph img.ph-ready{opacity:1}
+.fmt:hover .fmt-ph img{transform:scale(1.05)}
+.fmt-ico{position:absolute;left:14px;bottom:14px;width:42px;height:42px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  background:rgba(11,30,51,.76);color:var(--sun);font-size:16px;backdrop-filter:blur(6px)}
+.fmt-b{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.fmt-b h3{font-size:18px}
+.fmt-b p{font-size:14px;color:var(--muted);flex:1}
+.fmt-b .fmt-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px}
+.fmt-b .fmt-meta span{font-size:12.5px;font-weight:700;color:var(--sky2)}
+@media(max-width:960px){.fmt-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.fmt-grid{grid-template-columns:1fr}}
+
+/* ===================== GALLERY ===================== */
+.g-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:14px}
+.g-item{position:relative;border-radius:22px;overflow:hidden;background:linear-gradient(135deg,#17395c,#0c2540);box-shadow:var(--shadow-sm)}
+.g-item:nth-child(1){grid-column:1/3;grid-row:1/3}
+.g-item:nth-child(4){grid-column:3/5}
+.g-item img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s var(--ease),transform .7s var(--ease)}
+.g-item img.ph-ready{opacity:1}
+.g-item:hover img{transform:scale(1.06)}
+.g-item figcaption{position:absolute;left:14px;bottom:14px;right:14px;font-size:13px;font-weight:700;color:#eaf3fb;
+  text-shadow:0 2px 12px rgba(4,14,26,.8)}
+.g-item--cta{display:flex;flex-direction:column;justify-content:flex-end;gap:10px;padding:22px;
+  background:linear-gradient(150deg,var(--ink2),var(--ink) 60%,#2a1c52);color:#eaf3fb}
+.g-item--cta h3{color:var(--sun);font-size:19px}
+.g-item--cta p{font-size:13.5px;color:#c9dcee}
+@media(max-width:900px){
+  .g-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}
+  .g-item:nth-child(1){grid-column:1/3;grid-row:auto}
+  .g-item:nth-child(4){grid-column:auto}
+}
+@media(max-width:560px){.g-grid{grid-template-columns:1fr;grid-auto-rows:200px}.g-item:nth-child(1){grid-column:auto}}
+
+/* ===================== REVIEWS ===================== */
+.rev-stats{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:24px}
+.rev-stat{display:flex;align-items:center;gap:12px;padding:14px 20px;border-radius:18px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+.rev-stat b{font-family:var(--f1);font-size:22px;color:var(--ink)}
+.rev-stat span{font-size:13px;color:var(--muted);font-weight:600}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev{padding:22px;border-radius:22px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:12px}
+.rev-stars{color:var(--sun2);font-size:13px;letter-spacing:2px}
+.rev p{font-size:15px;color:var(--ink2);flex:1}
+.rev-who{display:flex;align-items:center;gap:12px}
+.rev-ava{width:42px;height:42px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-family:var(--f1);font-size:15px;
+  background:linear-gradient(135deg,var(--sky3),var(--sky2));color:#fff}
+.rev-who b{display:block;font-size:14.5px}
+.rev-who i{font-style:normal;font-size:12.5px;color:var(--muted)}
+@media(max-width:900px){.rev-grid{grid-template-columns:1fr}}
+
+/* ===================== CERTS ===================== */
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cert{position:relative;padding:24px;border-radius:24px;background:linear-gradient(150deg,#fdf7e9,#f4e6c8);
+  border:1px solid rgba(239,166,58,.4);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:10px;overflow:hidden}
+.cert::before{content:"";position:absolute;inset:10px;border-radius:18px;border:1.4px dashed rgba(180,130,40,.4);pointer-events:none}
+.cert h3{font-size:18px;color:#6b4708}
+.cert p{font-size:14px;color:#7d5c22;flex:1}
+.cert b{font-family:var(--f1);font-size:20px;color:#4e3503}
+.cert-ico{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:rgba(255,199,104,.5);color:#7a5008}
+@media(max-width:860px){.certs{grid-template-columns:1fr}}
+
+/* ===================== MAP ===================== */
+.map-box{display:grid;grid-template-columns:1fr .85fr;gap:20px;align-items:stretch}
+.map-frame{border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-sm);height:clamp(360px,46vw,470px);min-height:360px;background:var(--surface2)}
+.map-frame iframe{width:100%;height:100%;border:0;display:block}
+.map-side{display:flex;flex-direction:column;gap:14px}
+.map-info{padding:22px;border-radius:24px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-sm);display:grid;gap:14px}
+.map-row{display:flex;gap:12px;align-items:flex-start}
+.map-row i{width:36px;height:36px;flex:0 0 auto;border-radius:12px;display:flex;align-items:center;justify-content:center;background:rgba(59,143,214,.12);color:var(--sky2)}
+.map-row b{display:block;font-size:14.5px}
+.map-row span{font-size:13.5px;color:var(--muted)}
+.map-btns{display:grid;gap:10px}
+@media(max-width:960px){.map-box{grid-template-columns:1fr}}
+@media(max-width:920px){
+  .map-frame{height:clamp(320px,56vh,480px);min-height:320px}
+  .map-btns .btn{width:100%;padding:16px 22px;font-size:16px}
+}
+@media(max-width:560px){.map-frame{height:clamp(320px,58vh,460px)}}
+
+/* ===================== FAQ ===================== */
+.faq{display:grid;gap:12px}
+.faq-item{border-radius:20px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-sm);overflow:hidden}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px;text-align:left;
+  font-weight:700;font-size:15.5px;color:var(--ink)}
+.faq-q i{flex:0 0 auto;color:var(--sky2);transition:transform .3s var(--ease)}
+.faq-item.is-open .faq-q i{transform:rotate(180deg)}
+.faq-a{padding:0 20px 20px;font-size:14.5px;color:var(--muted);display:none}
+.faq-item.is-open .faq-a{display:block}
+
+/* ===================== CTA ===================== */
+.cta-box{position:relative;overflow:hidden;border-radius:32px;padding:clamp(28px,4vw,52px);
+  background:linear-gradient(140deg,var(--ink2),var(--ink) 55%,#241a4c);color:#eaf3fb;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center;box-shadow:var(--shadow)}
+.cta-box h2{color:#fff}
+.cta-box p{color:#c3d7ea;margin-top:12px;font-size:15.5px;max-width:520px}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.cta-photo{border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:#12283f}
+.cta-photo img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s var(--ease)}
+.cta-photo img.ph-ready{opacity:1}
+@media(max-width:860px){.cta-box{grid-template-columns:1fr}.cta-photo{order:-1;aspect-ratio:16/9}}
+.cta-box .btn-ghost{color:#eaf3fb;border-color:rgba(234,243,251,.4)}
+.cta-box .btn-ghost::after{background:rgba(234,243,251,.14)}
+
+/* ===================== PRICE BOARD ===================== */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pc{display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:var(--surface);border:1px solid var(--line);
+  box-shadow:var(--shadow-sm);height:100%;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.pc:hover{transform:translate3d(0,-5px,0);box-shadow:var(--shadow)}
+.pc-ph{position:relative;aspect-ratio:16/10;background:linear-gradient(135deg,#17395c,#0c2540)}
+.pc-ph img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s var(--ease)}
+.pc-ph img.ph-ready{opacity:1}
+.pc-ico{position:absolute;left:14px;bottom:14px;width:40px;height:40px;border-radius:13px;display:flex;align-items:center;justify-content:center;
+  background:rgba(11,30,51,.78);color:var(--sun);backdrop-filter:blur(6px);font-size:15px}
+.pc-b{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pc-b h3{font-size:17.5px}
+.pc-sub{font-size:13px;color:var(--muted)}
+.pc-list{list-style:none;display:grid;gap:8px;margin-top:4px;flex:1}
+.pc-list li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:14px;
+  padding-bottom:8px;border-bottom:1px dashed rgba(15,36,56,.14)}
+.pc-list li:last-child{border-bottom:0;padding-bottom:0}
+.pc-list span{color:var(--ink2)}
+.pc-list b{font-family:var(--f1);font-size:14.5px;color:var(--ink);white-space:nowrap}
+.pc-list b i{font-style:normal;font-family:var(--f2);font-size:12px;font-weight:600;color:var(--muted)}
+.pc-note{font-size:12.5px;color:var(--sun2);font-weight:600;background:rgba(255,199,104,.16);padding:9px 12px;border-radius:12px}
+.pc-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px}
+.pc-foot .btn{flex:1}
+@media(max-width:1100px){.price-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.price-grid{grid-template-columns:1fr}}
+.price-note{margin-top:18px;font-size:13px;color:var(--muted)}
+
+/* ===================== FOOTER ===================== */
+.ftr{margin-top:clamp(46px,6vw,80px);background:var(--ink);color:#c9dcee;padding:clamp(34px,4vw,56px) 0 26px}
+.ftr-in{width:min(var(--w),calc(100% - 40px));margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}
+.ftr .logo-txt b{color:#fff}
+.ftr .logo-txt i{color:#8fb2cf}
+.ftr p{font-size:14px;color:#9dbdd6;margin-top:14px;max-width:360px}
+.ftr h4{font-family:var(--f1);font-size:14px;color:#fff;margin-bottom:14px;letter-spacing:.04em}
+.ftr-links{display:grid;gap:9px}
+.ftr-links a,.ftr-links span{font-size:14px;color:#a9c6de;display:flex;align-items:center;gap:9px}
+.ftr-links a:hover{color:#fff}
+.ftr-links i{width:16px;text-align:center;color:var(--sky3);font-size:13px}
+.ftr-bot{width:min(var(--w),calc(100% - 40px));margin:28px auto 0;padding-top:20px;border-top:1px solid rgba(147,200,238,.18);
+  display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;font-size:12.5px;color:#7fa1bf}
+.ftr-bot a{color:#9dbdd6;text-decoration:underline}
+@media(max-width:860px){.ftr-in{grid-template-columns:1fr;gap:26px}}
+
+/* ===================== FAB / GLOW / TOASTS ===================== */
+#adminFab{display:none}
+.fab{position:fixed;right:calc(18px + env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));z-index:88;
+  display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:999px;font-weight:700;font-size:14px;
+  background:rgba(244,249,254,.94);color:var(--ink);border:1px solid var(--line);box-shadow:0 16px 40px rgba(11,30,51,.22);
+  backdrop-filter:blur(10px);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.fab i{color:var(--sky2)}
+.fab:hover{transform:translate3d(0,-3px,0);box-shadow:0 22px 48px rgba(11,30,51,.26)}
+@media(max-width:520px){.fab{padding:12px 16px;font-size:13px}}
+#cursorGlow{position:fixed;top:0;left:0;width:280px;height:280px;border-radius:50%;pointer-events:none;z-index:1;
+  background:radial-gradient(circle,rgba(59,143,214,.20),transparent 68%);transform:translate3d(-50%,-50%,0);opacity:0;transition:opacity .4s var(--ease)}
+#toasts{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:200;display:grid;gap:10px;
+  width:min(420px,calc(100% - 32px));pointer-events:none}
+.toast{padding:14px 18px;border-radius:16px;background:var(--ink);color:#eaf3fb;font-size:14px;font-weight:600;
+  box-shadow:0 20px 44px rgba(11,30,51,.3);animation:toastIn .35s var(--ease)}
+@keyframes toastIn{from{transform:translate3d(0,14px,0);opacity:0}to{transform:none;opacity:1}}
+
+/* ===================== MODALS ===================== */
+.overlay{position:fixed;inset:0;z-index:150;display:none;align-items:center;justify-content:center;padding:18px;
+  background:rgba(6,18,32,.62);backdrop-filter:blur(6px)}
+.overlay.is-open{display:flex}
+.modal{width:min(var(--mw,680px),100%);background:var(--surface);border-radius:26px;box-shadow:var(--shadow);
+  max-height:calc(var(--app-h) - 36px);display:flex;flex-direction:column;overflow:hidden;position:relative;
+  animation:modalIn .32s var(--ease)}
+@keyframes modalIn{from{transform:translate3d(0,16px,0) scale(.985);opacity:0}to{transform:none;opacity:1}}
+@media(max-width:640px){
+  .overlay{padding:0;align-items:flex-end}
+  .modal{width:100%;border-radius:26px 26px 0 0;max-height:calc(var(--app-h) - 10px)}
+  .modal-body,.booking-body,.adm-body,.privacy-body{padding-bottom:calc(18px + env(safe-area-inset-bottom))}
+}
+.booking-head{padding:20px 22px 14px;border-bottom:1px solid var(--line);flex:0 0 auto;background:linear-gradient(180deg,#f7fbff,var(--surface))}
+.bk-head-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.bk-badge{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--sky2)}
+.bk-badge svg{width:26px;height:26px}
+.booking-head h3{font-size:clamp(18px,2.4vw,22px)}
+.bk-steps{display:flex;gap:8px;margin-top:14px}
+.bk-step{flex:1;display:flex;align-items:center;gap:9px;padding:9px 12px;border-radius:14px;background:var(--surface2);
+  font-size:13px;font-weight:700;color:var(--muted);transition:background .3s var(--ease),color .3s var(--ease)}
+.bk-step b{width:22px;height:22px;flex:0 0 auto;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:rgba(15,36,56,.12);font-size:12px;font-family:var(--f1)}
+.bk-step.is-active{background:linear-gradient(135deg,var(--sky),var(--sky2));color:#fff}
+.bk-step.is-active b{background:rgba(255,255,255,.28)}
+.bk-step.is-done{background:rgba(47,143,107,.14);color:var(--ok)}
+.bk-step.is-done b{background:rgba(47,143,107,.22)}
+@media(max-width:520px){.bk-step span{display:none}.bk-step{justify-content:center}}
+.booking-body{padding:20px 22px;overflow-y:auto;flex:1 1 auto;min-height:0;-webkit-overflow-scrolling:touch}
+.booking-foot{padding:16px 22px calc(18px + env(safe-area-inset-bottom));border-top:1px solid var(--line);flex:0 0 auto;
+  background:linear-gradient(0deg,#f7fbff,var(--surface))}
+.bk-sum{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:var(--muted);margin-bottom:12px}
+.bk-sum b{color:var(--ink);font-family:var(--f1);font-size:13.5px}
+.bk-sum .bk-total{margin-left:auto}
+.bk-err{margin-bottom:12px;padding:12px 14px;border-radius:14px;background:rgba(182,63,63,.12);color:var(--danger);font-size:13.5px;font-weight:700}
+.bk-actions{display:flex;gap:10px}
+.bk-actions .btn{flex:1}
+.bk-actions .btn-ghost{flex:0 0 auto;min-width:110px}
+
+/* ===================== FORM FIELDS ===================== */
+.fld{display:grid;gap:6px;margin-bottom:14px}
+.fld > span{font-size:13px;font-weight:700;color:var(--ink2)}
+.fld input,.fld select,.fld textarea{
+  width:100%;padding:14px 16px;border-radius:14px;background:#fff;border:1.6px solid rgba(15,36,56,.14);
+  font-size:15px;transition:border-color .25s var(--ease),box-shadow .25s var(--ease)}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:0;border-color:var(--sky);box-shadow:0 0 0 4px rgba(59,143,214,.16)}
+.fld textarea{min-height:88px;resize:vertical}
+.fld-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.fld-row{grid-template-columns:1fr}}
+.fld-hint{font-size:12px;color:var(--muted)}
+.chk{display:flex;gap:11px;align-items:flex-start;font-size:13.5px;color:var(--ink2);cursor:pointer;margin:6px 0 16px}
+.chk input{width:20px;height:20px;flex:0 0 auto;margin-top:1px;accent-color:var(--sky2)}
+.chk a{color:var(--sky2);text-decoration:underline}
+
+/* ===================== BOOKING STEP 1 ===================== */
+.tar-list{display:grid;gap:12px}
+.tar{display:flex;gap:14px;align-items:center;padding:12px;border-radius:20px;background:#fff;border:1.6px solid rgba(15,36,56,.10);
+  transition:border-color .25s var(--ease),box-shadow .25s var(--ease)}
+.tar.is-on{border-color:var(--sky);box-shadow:0 10px 26px rgba(59,143,214,.16)}
+.tar-ph{width:86px;height:74px;flex:0 0 auto;border-radius:15px;overflow:hidden;background:linear-gradient(135deg,#17395c,#0c2540)}
+.tar-ph img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s var(--ease)}
+.tar-ph img.ph-ready{opacity:1}
+.tar-b{flex:1;min-width:0}
+.tar-b h4{font-family:var(--f1);font-size:15px;margin-bottom:3px}
+.tar-b p{font-size:12.5px;color:var(--muted)}
+.tar-durs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.dur{padding:8px 12px;border-radius:12px;background:var(--surface2);font-size:12.5px;font-weight:700;color:var(--ink2);
+  display:inline-flex;flex-direction:column;gap:2px;align-items:flex-start;transition:background .25s var(--ease),transform .25s var(--ease)}
+.dur small{font-size:11.5px;font-weight:600;color:var(--muted)}
+.dur:hover{transform:translate3d(0,-2px,0)}
+.dur.is-on{background:linear-gradient(135deg,var(--sky),var(--sky2));color:#fff}
+.dur.is-on small{color:rgba(255,255,255,.82)}
+.bk-hint{padding:14px 16px;border-radius:16px;background:rgba(59,143,214,.10);font-size:13.5px;color:var(--ink2);font-weight:600}
+.bk-items{display:grid;gap:10px;margin-top:16px}
+.bk-item{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.bk-item b{font-size:14px;display:block}
+.bk-item span{font-size:12.5px;color:var(--muted)}
+.bk-item .bk-item-p{margin-left:auto;font-family:var(--f1);font-size:14px;white-space:nowrap}
+.bk-item button{width:32px;height:32px;border-radius:10px;background:rgba(182,63,63,.12);color:var(--danger);flex:0 0 auto}
+.bk-total-row{display:flex;justify-content:space-between;align-items:center;padding:14px 4px 0;font-size:14px;font-weight:700}
+.bk-total-row b{font-family:var(--f1);font-size:17px}
+
+/* ===================== BOOKING STEP 2 ===================== */
+.cal-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.cal-title{font-family:var(--f1);font-size:15px}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cal-dow{text-align:center;font-size:11.5px;font-weight:700;color:var(--muted);padding-bottom:4px}
+.cal-day{aspect-ratio:1/1;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:13.5px;font-weight:700;
+  background:transparent;color:var(--ink2);border:1.4px solid transparent;transition:background .25s var(--ease),transform .25s var(--ease)}
+.cal-day:hover:not([disabled]){background:var(--surface2);transform:translate3d(0,-2px,0)}
+.cal-day.is-empty{pointer-events:none;opacity:0}
+.cal-day.is-today{border-color:var(--sky3)}
+.cal-day.is-sel{background:linear-gradient(135deg,var(--sky),var(--sky2));color:#fff}
+.cal-day.is-full{color:rgba(15,36,56,.28);text-decoration:line-through}
+.cal-day[disabled]{opacity:.32;cursor:not-allowed}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:6px}
+.slot{padding:11px 6px;border-radius:13px;background:var(--surface2);font-size:13.5px;font-weight:700;color:var(--ink2);
+  display:flex;flex-direction:column;align-items:center;gap:2px;transition:background .25s var(--ease),transform .25s var(--ease)}
+.slot small{font-size:10.5px;font-weight:600;color:var(--muted)}
+.slot:hover:not([disabled]){transform:translate3d(0,-2px,0)}
+.slot.is-on{background:linear-gradient(135deg,var(--sky),var(--sky2));color:#fff}
+.slot.is-on small{color:rgba(255,255,255,.85)}
+.slot[disabled]{opacity:.34;cursor:not-allowed;text-decoration:line-through}
+@media(max-width:520px){.slots{grid-template-columns:repeat(3,1fr)}}
+.guests{display:flex;flex-wrap:wrap;gap:8px}
+.g-btn{min-width:46px;padding:11px 12px;border-radius:13px;background:var(--surface2);font-size:14px;font-weight:700;color:var(--ink2);
+  transition:background .25s var(--ease),transform .25s var(--ease)}
+.g-btn:hover{transform:translate3d(0,-2px,0)}
+.g-btn.is-on{background:linear-gradient(135deg,var(--sun),var(--sun2));color:#3a2508}
+.bk-label{font-size:13px;font-weight:800;color:var(--ink2);margin:18px 0 9px;display:flex;align-items:center;gap:8px}
+.bk-label i{color:var(--sky2);font-size:13px}
+
+/* ===================== DONE ===================== */
+.done-head{padding:26px 22px 16px;text-align:center;background:linear-gradient(180deg,#f2fbf6,var(--surface))}
+.done-logo{width:62px;height:62px;margin:0 auto 12px;display:block}
+.done-head h3{font-size:clamp(19px,2.6vw,24px)}
+.done-head p{font-size:14px;color:var(--muted);margin-top:8px}
+.done-info{display:grid;gap:9px;margin-top:18px}
+.done-row{display:flex;justify-content:space-between;gap:14px;font-size:14px;padding-bottom:9px;border-bottom:1px dashed rgba(15,36,56,.14)}
+.done-row:last-child{border-bottom:0}
+.done-row span{color:var(--muted)}
+.done-row b{text-align:right}
+.route-map{margin-top:20px;padding:16px;border-radius:20px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.route-svg{width:100%;height:clamp(150px,26vw,210px)}
+.route-bg{fill:none;stroke:rgba(15,36,56,.14);stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.route-line{fill:none;stroke:url(#routeGrad);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:10 9}
+.route-dot{fill:var(--sun);stroke:#fff;stroke-width:2}
+.route-steps{display:flex;justify-content:space-between;gap:8px}
+.route-steps span{font-size:12.5px;font-weight:700;color:var(--muted);padding:7px 11px;border-radius:11px;background:var(--surface2);
+  transition:background .35s var(--ease),color .35s var(--ease),transform .35s var(--ease)}
+.route-steps span.is-on{background:linear-gradient(135deg,var(--sky),var(--sky2));color:#fff;transform:translate3d(0,-2px,0)}
+
+/* ===================== AUTH ===================== */
+.auth-modal{--mw:430px}
+.auth-card{position:relative;padding:34px 28px 26px;background:var(--surface);overflow:hidden;display:flex;flex-direction:column}
+.auth-aurora{position:absolute;inset:-30% -20% auto -20%;height:280px;pointer-events:none;
+  background:radial-gradient(circle at 30% 40%,rgba(123,92,255,.5),transparent 62%),radial-gradient(circle at 70% 55%,rgba(59,143,214,.55),transparent 62%),radial-gradient(circle at 50% 20%,rgba(255,199,104,.4),transparent 60%);
+  filter:blur(40px);opacity:.65;animation:auraBreath 14s ease-in-out infinite}
+.auth-card > *:not(.auth-aurora){position:relative;z-index:1}
+.auth-close{position:absolute;right:14px;top:14px;z-index:2}
+.auth-badge{width:52px;height:52px;margin-bottom:12px}
+.auth-badge svg{width:100%;height:100%}
+.auth-card h3{font-size:20px;margin-bottom:6px}
+.auth-sub{font-size:13.5px;color:var(--muted);margin-bottom:20px}
+.auth-err{padding:11px 14px;border-radius:13px;background:rgba(182,63,63,.12);color:var(--danger);font-size:13px;font-weight:700;margin-bottom:12px}
+.auth-note{font-size:12px;color:var(--muted);margin-top:16px;display:flex;gap:8px;align-items:flex-start;line-height:1.45}
+.auth-note i{color:var(--sky2);margin-top:2px}
+.auth-card .link-btn{display:block;margin:10px auto 0}
+.rst-step{display:none}
+.rst-step.is-on{display:block}
+.rst-back{font-size:13px;color:var(--sky2);font-weight:700;margin-top:8px}
+.rst-demo{padding:12px 14px;border-radius:14px;background:rgba(255,199,104,.18);border:1px dashed rgba(239,166,58,.5);
+  font-size:13px;font-weight:700;color:#7a5008;margin-bottom:14px}
+
+/* ===================== ADMIN ===================== */
+.adm-modal{--mw:1080px}
+.adm-shell{display:flex;flex-direction:column;min-height:0;height:100%}
+.adm-head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 22px;border-bottom:1px solid var(--line);
+  background:linear-gradient(180deg,#f7fbff,var(--surface));flex:0 0 auto}
+.adm-head-l{display:flex;align-items:center;gap:13px;min-width:0}
+.adm-head-l svg{width:40px;height:40px;flex:0 0 auto}
+.adm-head-l b{display:block;font-family:var(--f1);font-size:16px}
+.adm-head-l span{font-size:12.5px;color:var(--muted)}
+.adm-tabs{display:flex;gap:6px;padding:12px 18px;overflow-x:auto;border-bottom:1px solid var(--line);flex:0 0 auto;background:var(--surface)}
+.adm-tabs button{padding:10px 15px;border-radius:13px;font-size:13.5px;font-weight:700;color:var(--ink2);background:var(--surface2);white-space:nowrap;
+  transition:background .25s var(--ease),color .25s var(--ease)}
+.adm-tabs button:hover{background:#c9dcee}
+.adm-tabs button.is-active{background:linear-gradient(135deg,var(--sky),var(--sky2));color:#fff}
+.adm-tabs button[hidden]{display:none}
+.adm-body{flex:1 1 auto;min-height:0;overflow-y:auto;padding:20px 22px;-webkit-overflow-scrolling:touch}
+.adm-pane[hidden]{display:none}
+.adm-sub{font-size:13px;color:var(--muted);margin-bottom:14px}
+.adm-box{padding:18px;border-radius:20px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-sm);margin-bottom:16px}
+.adm-box h4{font-family:var(--f1);font-size:14.5px;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.adm-box h4 i{color:var(--sky2)}
+.adm-cal-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.adm-cal-title{font-family:var(--f1);font-size:15px}
+.adm-cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.acd{aspect-ratio:1/1;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  font-size:13px;font-weight:700;color:var(--ink2);background:var(--surface2);transition:transform .25s var(--ease),background .25s var(--ease)}
+.acd small{font-size:10px;font-weight:700;color:var(--sky2)}
+.acd:hover{transform:translate3d(0,-2px,0)}
+.acd.is-empty{background:transparent;pointer-events:none}
+.acd.is-today{box-shadow:inset 0 0 0 1.6px var(--sky3)}
+.acd.is-sel{background:linear-gradient(135deg,var(--sky),var(--sky2));color:#fff}
+.acd.is-sel small{color:rgba(255,255,255,.9)}
+.acd.has-bk small{color:var(--sun2)}
+.acd.is-sel.has-bk small{color:#ffe6b5}
+.adm-day-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:12px}
+.adm-day-head b{font-family:var(--f1);font-size:15px}
+.adm-day-head span{font-size:12.5px;color:var(--muted)}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;font-size:11.5px;font-weight:800;letter-spacing:.03em}
+.chip-new{background:rgba(59,143,214,.14);color:var(--sky2)}
+.chip-confirmed{background:rgba(47,143,107,.14);color:var(--ok)}
+.chip-cancelled{background:rgba(182,63,63,.14);color:var(--danger)}
+.adm-list-row{padding:14px;border-radius:16px;background:var(--surface);border:1px solid var(--line);margin-bottom:10px}
+.adm-list-row .lr-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:8px}
+.adm-list-row .lr-top b{font-family:var(--f1);font-size:14.5px}
+.adm-list-row .lr-meta{font-size:13px;color:var(--muted);display:grid;gap:4px;margin-bottom:10px}
+.adm-list-row .lr-meta i{color:var(--sky2);width:16px;text-align:center}
+.adm-acts{display:flex;flex-wrap:wrap;gap:8px}
+.tbl-wrap{overflow-x:auto;border-radius:16px;border:1px solid var(--line);background:#fff}
+table.adm-tbl{width:100%;border-collapse:collapse;min-width:760px;font-size:13.5px}
+table.adm-tbl th{text-align:left;padding:13px 14px;background:var(--surface2);font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink2);white-space:nowrap}
+table.adm-tbl td{padding:13px 14px;border-top:1px solid var(--line);vertical-align:top}
+table.adm-tbl small{display:block;color:var(--muted);font-size:12px}
+.adm-empty{padding:26px;text-align:center;font-size:14px;color:var(--muted)}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.stat{padding:18px;border-radius:20px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+.stat b{font-family:var(--f1);font-size:22px;display:block}
+.stat span{font-size:12.5px;color:var(--muted);font-weight:600}
+.bars{display:flex;align-items:flex-end;gap:12px;height:150px;padding-top:10px}
+.bar-col{flex:1;display:flex;flex-direction:column;align-items:center;gap:7px;justify-content:flex-end;height:100%}
+.bar{width:100%;max-width:46px;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,var(--sky),var(--sky2));min-height:4px}
+.bar-col span{font-size:11px;font-weight:700;color:var(--muted);white-space:nowrap}
+@media(max-width:860px){.stat-grid{grid-template-columns:repeat(2,1fr)}}
+.staff-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:14px;border-radius:16px;background:var(--surface);border:1px solid var(--line);margin-bottom:10px}
+.staff-row .sr-main{flex:1;min-width:180px}
+.staff-row b{display:block;font-size:14.5px}
+.staff-row span{font-size:12.5px;color:var(--muted)}
+.hwid-tag{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;font-size:11.5px;font-weight:800;
+  background:rgba(47,143,107,.14);color:var(--ok)}
+.hwid-tag.is-off{background:rgba(182,63,63,.12);color:var(--danger)}
+.role-pill{padding:5px 11px;border-radius:999px;font-size:11.5px;font-weight:800;background:rgba(123,92,255,.14);color:#5b3fd6}
+.set-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px dashed var(--line)}
+.set-row:last-child{border-bottom:0}
+.set-row b{font-size:14px}
+.set-row span{font-size:12.5px;color:var(--muted);display:block}
+.sfld{display:grid;gap:6px}
+.sfld label,.sfld > span{font-size:12px;font-weight:700;color:var(--muted)}
+.sfld input,.sfld select{padding:11px 13px;border-radius:12px;border:1.6px solid rgba(15,36,56,.14);background:#fff;font-size:14px}
+.sfld input:focus,.sfld select:focus{outline:0;border-color:var(--sky);box-shadow:0 0 0 4px rgba(59,143,214,.14)}
+.site-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.site-sections{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.site-sec-row{display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:13px;background:var(--surface);border:1px solid var(--line);font-size:13.5px;font-weight:600}
+.site-sec-row input{width:18px;height:18px;accent-color:var(--sky2)}
+.pe-row{display:grid;grid-template-columns:1.4fr .8fr .8fr;gap:10px;align-items:center;margin-bottom:9px}
+.pe-row > span{font-size:13px;font-weight:600;color:var(--ink2)}
+.pe-row input{padding:10px 12px;border-radius:11px;border:1.6px solid rgba(15,36,56,.14);font-size:13.5px;width:100%}
+.msg-ok{padding:11px 14px;border-radius:13px;background:rgba(47,143,107,.13);color:var(--ok);font-size:13px;font-weight:700;margin-top:12px}
+.msg-err{padding:11px 14px;border-radius:13px;background:rgba(182,63,63,.12);color:var(--danger);font-size:13px;font-weight:700;margin-top:12px}
+@media(max-width:720px){
+  .site-grid,.site-sections{grid-template-columns:1fr}
+  .pe-row{grid-template-columns:1fr 1fr}
+  .pe-row > span{grid-column:1/3}
+}
+@media(max-width:640px){
+  .adm-modal{max-height:calc(var(--app-h) - 6px)}
+  .adm-tabs{padding:10px 14px}
+  .adm-body{padding:16px 14px}
+  .adm-head{padding:14px 16px}
+}
+
+/* ===================== PRIVACY ===================== */
+.privacy-modal{--mw:720px}
+.privacy-head{padding:20px 22px 14px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;flex:0 0 auto}
+.privacy-body{padding:20px 22px;overflow-y:auto;flex:1 1 auto;min-height:0;font-size:14px;color:var(--ink2)}
+.privacy-body h4{font-family:var(--f1);font-size:14.5px;margin:16px 0 8px}
+.privacy-body p{margin-bottom:10px;color:var(--muted)}
+.privacy-foot{padding:14px 22px calc(18px + env(safe-area-inset-bottom));border-top:1px solid var(--line);flex:0 0 auto}
+
+/* ===================== REVEAL ===================== */
+.js .reveal{opacity:0;transform:translate3d(0,18px,0)}
+.js .reveal.is-in{opacity:1;transform:none;transition:opacity .6s var(--ease),transform .6s var(--ease)}
+
+/* ===================== REDUCED MOTION ===================== */
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  .marquee-track{animation-name:marq !important;animation-duration:var(--marquee-dur) !important;animation-iteration-count:infinite !important;animation-timing-function:linear !important}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="bg-decor" aria-hidden="true">
+  <span class="bg-blob bg-blob--1"></span>
+  <span class="bg-blob bg-blob--2"></span>
+  <span class="bg-blob bg-blob--3"></span>
+</div>
+
+<div class="side-art side-art--l" aria-hidden="true">
+  <div class="rail-track">
+    <div class="rail-seq">
+      <span class="rail-word">НЕБО · Арзамас</span>
+      <span class="rail-word">Прыгай · летай</span>
+      <span class="rail-word">2 этаж</span>
+    </div>
+    <div class="rail-seq">
+      <span class="rail-word">НЕБО · Арзамас</span>
+      <span class="rail-word">Прыгай · летай</span>
+      <span class="rail-word">2 этаж</span>
+    </div>
+  </div>
+</div>
+<div class="side-art side-art--r" aria-hidden="true">
+  <div class="rail-track">
+    <div class="rail-seq">
+      <span class="rail-word">16 батутов</span>
+      <span class="rail-word">Поролоновая яма</span>
+      <span class="rail-word">День рождения</span>
+    </div>
+    <div class="rail-seq">
+      <span class="rail-word">16 батутов</span>
+      <span class="rail-word">Поролоновая яма</span>
+      <span class="rail-word">День рождения</span>
+    </div>
+  </div>
+</div>
+
+<div id="cursorGlow" aria-hidden="true"></div>
+
+<header class="hdr" id="header">
+  <div class="hdr-in">
+    <a class="logo" href="#top" data-page-link="home" aria-label="НЕБО — на главную">
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#logoMark"></use></svg>
+      <span class="logo-txt"><b>НЕБО</b><i>батутный центр · Арзамас</i></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Основное меню">
+      <a href="#about" data-nav="about">О центре</a>
+      <a href="#formats" data-nav="formats">Форматы</a>
+      <a href="#gallery" data-nav="gallery">Галерея</a>
+      <a href="#reviews" data-nav="reviews">Отзывы</a>
+      <a href="#uslugi" id="navUslugi" data-nav="services">Услуги</a>
+      <a href="#certs" data-nav="certs">Сертификаты</a>
+      <a href="#map" data-nav="map">Как добраться</a>
+    </nav>
+    <div class="hdr-right">
+      <span class="open-chip" id="openStatus"><i class="fa-solid fa-circle"></i><span id="openText">Открыто</span></span>
+      <a class="hdr-tel" href="tel:+79000000000"><i class="fa-solid fa-phone"></i> +7 (900) 000-00-00</a>
+      <button class="btn btn-hdr" type="button" data-open-booking>Забронировать</button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Меню" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== ГЛАВНАЯ ===================== -->
+<main id="pageHome" data-page="home">
+
+  <section class="hero" id="top">
+    <div class="hero-in">
+      <div class="hero-copy">
+        <div class="hero-brand">
+          <svg class="hero-logo" viewBox="0 0 64 64" aria-hidden="true"><use href="#logoMark"></use></svg>
+          <div class="hb-pill"><span id="happyLabel">Ближайший старт</span><b id="happyTimer">—</b></div>
+        </div>
+        <h1>Прыгай, летай <span>и празднуй</span> в «НЕБО»</h1>
+        <p class="hero-lead">Батутный центр в Арзамасе: 16 батутов, поролоновая яма, лабиринт и комната для праздников. Крытая арена — можно в любую погоду.</p>
+        <div class="hero-chips">
+          <span><i class="fa-solid fa-location-dot"></i> Арзамас, 2 этаж</span>
+          <span><i class="fa-regular fa-clock"></i> 10:00–21:00 каждый день</span>
+          <span><i class="fa-solid fa-child-reaching"></i> от 2 лет</span>
+        </div>
+        <div class="hero-cta">
+          <button class="btn btn-lg" type="button" data-open-booking>Забронировать</button>
+          <button class="btn btn-ghost btn-lg" type="button" data-open-booking="room">День рождения</button>
+          <a class="btn btn-link" href="#uslugi">Цены на услуги <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="hero-stats">
+          <div><b data-count="16">16</b><span>батутов</span></div>
+          <div><b data-count="1200">1 200</b><span>м² арены</span></div>
+          <div><b data-count="6">6</b><span>форматов</span></div>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="hp-aura"></div>
+        <div class="hp-grid">
+          <figure class="hp-main"><img data-ph="arena:1300" alt="Батутная арена «НЕБО»" fetchpriority="high" decoding="async"></figure>
+          <figure class="hp-cell"><img data-ph="foam:700" alt="Поролоновая яма" loading="lazy" decoding="async"></figure>
+          <figure class="hp-cell"><img data-ph="party:700" alt="Праздник в «НЕБО»" loading="lazy" decoding="async"></figure>
+        </div>
+        <span class="hp-tag">Крытая арена · 16 батутов</span>
+        <span class="hp-seal"><i class="fa-solid fa-shield-heart"></i> Безопасно</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" id="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-seq">
+        <span class="mq-item"><i class="fa-solid fa-circle"></i> Поролоновая яма</span>
+        <span class="mq-item mq-item--hot"><i class="fa-solid fa-circle"></i> День рождения</span>
+        <span class="mq-item"><i class="fa-solid fa-circle"></i> 16 батутов</span>
+        <span class="mq-item"><i class="fa-solid fa-circle"></i> Лабиринт</span>
+        <span class="mq-item"><i class="fa-solid fa-circle"></i> Тренировки с инструктором</span>
+      </div>
+      <div class="marquee-seq">
+        <span class="mq-item"><i class="fa-solid fa-circle"></i> Поролоновая яма</span>
+        <span class="mq-item mq-item--hot"><i class="fa-solid fa-circle"></i> День рождения</span>
+        <span class="mq-item"><i class="fa-solid fa-circle"></i> 16 батутов</span>
+        <span class="mq-item"><i class="fa-solid fa-circle"></i> Лабиринт</span>
+        <span class="mq-item"><i class="fa-solid fa-circle"></i> Тренировки с инструктором</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="sec reveal" data-sec="about" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i class="fa-solid fa-circle"></i> О центре</span>
+        <h2>Крытая арена, где безопасно и весело</h2>
+        <p>«НЕБО» — большой батутный центр в Арзамасе. Прыжки на профессиональных батутах, мягкая поролоновая яма, лабиринт для малышей, зона тренировок с инструктором и отдельная комната для праздников.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-media">
+          <figure><img data-ph="arena:900" alt="Батутная арена" loading="lazy" decoding="async"></figure>
+          <figure><img data-ph="mat:600" alt="Батутная дорожка" loading="lazy" decoding="async"></figure>
+          <figure><img data-ph="kids:600" alt="Лабиринт" loading="lazy" decoding="async"></figure>
+        </div>
+        <div>
+          <ul class="about-list">
+            <li><i class="fa-solid fa-check"></i><span><b>16 батутов</b> разных типов — от дорожек до профессиональных сеток.</span></li>
+            <li><i class="fa-solid fa-check"></i><span><b>Поролоновая яма</b> с мягкими кубиками и шарами.</span></li>
+            <li><i class="fa-solid fa-check"></i><span><b>Инструкторы</b> следят за техникой и страхуют на арене.</span></li>
+            <li><i class="fa-solid fa-check"></i><span><b>Комната праздников</b> — стол, торт, музыка и место для родителей.</span></li>
+            <li><i class="fa-solid fa-check"></i><span><b>Крытая площадка</b> — работаем в дождь, мороз и жару.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMATS -->
+  <section class="sec reveal" data-sec="formats" id="formats">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i class="fa-solid fa-circle"></i> Форматы</span>
+        <h2>6 форматов отдыха</h2>
+        <p>Свободное посещение, детская площадка, тренировки, семейные занятия и праздники — выбирайте под настроение.</p>
+      </div>
+      <div class="fmt-grid">
+        <article class="fmt">
+          <div class="fmt-ph"><img data-ph="arena:700" alt="Свободное посещение" loading="lazy" decoding="async"><span class="fmt-ico"><i class="fa-solid fa-person-running"></i></span></div>
+          <div class="fmt-b">
+            <h3>Свободное посещение</h3>
+            <p>Прыгайте на 16 батутах, ныряйте в поролоновую яму и проходите лабиринт без ограничений.</p>
+            <div class="fmt-meta"><span>от 30 минут</span><button class="btn btn-sm" type="button" data-open-booking="single">Выбрать</button></div>
+          </div>
+        </article>
+        <article class="fmt">
+          <div class="fmt-ph"><img data-ph="play:700" alt="Детская площадка" loading="lazy" decoding="async"><span class="fmt-ico"><i class="fa-solid fa-shapes"></i></span></div>
+          <div class="fmt-b">
+            <h3>Детская площадка</h3>
+            <p>Мягкая зона для малышей 2–6 лет: батуты с низкой сеткой, шары и лабиринт.</p>
+            <div class="fmt-meta"><span>безлимит до закрытия</span><button class="btn btn-sm" type="button" data-open-booking data-bk-sid="playground" data-bk-dur="day">Выбрать</button></div>
+          </div>
+        </article>
+        <article class="fmt">
+          <div class="fmt-ph"><img data-ph="gym:700" alt="Тренировка с инструктором" loading="lazy" decoding="async"><span class="fmt-ico"><i class="fa-solid fa-user-shield"></i></span></div>
+          <div class="fmt-b">
+            <h3>Тренировка с инструктором</h3>
+            <p>Персональная работа: разминка, базовые прыжки, сальто и растяжка.</p>
+            <div class="fmt-meta"><span>60 минут</span><button class="btn btn-sm" type="button" data-open-booking data-bk-sid="training" data-bk-dur="60-1">Выбрать</button></div>
+          </div>
+        </article>
+        <article class="fmt">
+          <div class="fmt-ph"><img data-ph="confetti:700" alt="Семейное занятие" loading="lazy" decoding="async"><span class="fmt-ico"><i class="fa-solid fa-house-chimney-user"></i></span></div>
+          <div class="fmt-b">
+            <h3>Семейное занятие</h3>
+            <p>Родители и дети прыгают вместе с инструктором — весело и безопасно.</p>
+            <div class="fmt-meta"><span>60 минут</span><button class="btn btn-sm" type="button" data-open-booking="family">Выбрать</button></div>
+          </div>
+        </article>
+        <article class="fmt">
+          <div class="fmt-ph"><img data-ph="room:700" alt="Комната для праздников" loading="lazy" decoding="async"><span class="fmt-ico"><i class="fa-solid fa-cake-candles"></i></span></div>
+          <div class="fmt-b">
+            <h3>День рождения</h3>
+            <p>Комната для праздников, арена в вашем распоряжении, торт и музыка.</p>
+            <div class="fmt-meta"><span>от 60 минут</span><button class="btn btn-sm btn-sun" type="button" data-open-booking="room">Забронировать</button></div>
+          </div>
+        </article>
+        <article class="fmt">
+          <div class="fmt-ph"><img data-ph="slide:700" alt="Лабиринт и игровая зона" loading="lazy" decoding="async"><span class="fmt-ico"><i class="fa-solid fa-children"></i></span></div>
+          <div class="fmt-b">
+            <h3>Лабиринт и игровая зона</h3>
+            <p>Лабиринт, горка, бассейн с шарами — для детей, которые хотят ещё больше движения.</p>
+            <div class="fmt-meta"><span>входит в посещение</span><button class="btn btn-sm" type="button" data-open-booking>Выбрать</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="sec reveal" data-sec="gallery" id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i class="fa-solid fa-circle"></i> Галерея</span>
+        <h2>Как у нас внутри</h2>
+        <p>Крытые арены, мягкие зоны и комнаты для праздников — всё, что нужно для активного отдыха.</p>
+      </div>
+      <div class="g-grid">
+        <figure class="g-item"><img data-ph="arena:1100" alt="Батутная арена" loading="lazy" decoding="async"><figcaption>Батутная арена · 16 батутов</figcaption></figure>
+        <figure class="g-item"><img data-ph="foam:700" alt="Поролоновая яма" loading="lazy" decoding="async"><figcaption>Поролоновая яма</figcaption></figure>
+        <figure class="g-item"><img data-ph="kids:700" alt="Лабиринт" loading="lazy" decoding="async"><figcaption>Лабиринт</figcaption></figure>
+        <figure class="g-item"><img data-ph="decor:900" alt="Оформление праздника" loading="lazy" decoding="async"><figcaption>Оформление праздника</figcaption></figure>
+        <figure class="g-item"><img data-ph="gym:700" alt="Тренировка" loading="lazy" decoding="async"><figcaption>Тренировки с инструктором</figcaption></figure>
+        <figure class="g-item g-item--cta">
+          <h3>День рождения в «НЕБО»</h3>
+          <p>Комната для праздников, арена и торт — соберём праздник под ключ.</p>
+          <button class="btn" type="button" data-open-booking="room">Забронировать</button>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="sec reveal" data-sec="reviews" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i class="fa-solid fa-circle"></i> Отзывы</span>
+        <h2>Что говорят гости</h2>
+      </div>
+      <div class="rev-stats">
+        <div class="rev-stat"><b>4,7</b><span>из 5 — средняя оценка</span></div>
+        <div class="rev-stat"><b>782</b><span>оценки за год</span></div>
+        <div class="rev-stat"><b>111</b><span>гостей рекомендуют</span></div>
+      </div>
+      <div class="rev-grid" id="reviewsGrid"></div>
+    </div>
+  </section>
+
+  <!-- CERTS -->
+  <section class="sec reveal" data-sec="certs" id="certs">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i class="fa-solid fa-circle"></i> Сертификаты</span>
+        <h2>Подарочные сертификаты</h2>
+        <p>Красивый подарок для друга, ребёнка или семьи — сертификат на посещение батутного центра.</p>
+      </div>
+      <div class="certs">
+        <article class="cert">
+          <div class="cert-ico"><i class="fa-solid fa-ticket"></i></div>
+          <h3>Сертификат на 60 минут</h3>
+          <p>Свободное посещение арены для одного гостя. Действует 12 месяцев.</p>
+          <b>550 ₽</b>
+        </article>
+        <article class="cert">
+          <div class="cert-ico"><i class="fa-solid fa-gift"></i></div>
+          <h3>Сертификат на праздник</h3>
+          <p>Комната для праздников + арена. Подберём дату и время вместе с вами.</p>
+          <b>от 1 500 ₽</b>
+        </article>
+        <article class="cert">
+          <div class="cert-ico"><i class="fa-solid fa-star"></i></div>
+          <h3>Сертификат на тренировку</h3>
+          <p>Персональное занятие с инструктором: 60 минут индивидуально.</p>
+          <b>1 600 ₽</b>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="sec reveal" data-sec="map" id="map">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i class="fa-solid fa-circle"></i> Как добраться</span>
+        <h2>Мы на 2 этаже</h2>
+        <p>Вход со стороны улицы, дальше — лестница на второй этаж. Всё просто.</p>
+      </div>
+      <div class="map-box">
+        <div class="map-frame">
+          <iframe title="Карта: батутный центр НЕБО, Арзамас" src="https://yandex.ru/map-widget/v1/?ll=43.820484%2C55.420735&z=16&pt=43.820484,55.420735,pm2rdm&lang=ru_RU" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="map-side">
+          <div class="map-info">
+            <div class="map-row"><i class="fa-solid fa-location-dot"></i><div><b>Арзамас, 2 этаж</b><span>Точный адрес — уточняйте у администратора</span></div></div>
+            <div class="map-row"><i class="fa-regular fa-clock"></i><div><b>10:00–21:00</b><span>Каждый день, без выходных</span></div></div>
+            <div class="map-row"><i class="fa-solid fa-phone"></i><div><b>+7 (900) 000-00-00</b><span>Бронь и вопросы</span></div></div>
+            <div class="map-row"><i class="fa-solid fa-signs-post"></i><div><b>Вход → Лестница → 2 этаж</b><span>Ориентиры на месте</span></div></div>
+          </div>
+          <div class="map-btns">
+            <a class="btn" href="https://yandex.ru/maps/org/batutny_tsentr/1783421469/" target="_blank" rel="noopener">Открыть в Яндекс.Картах</a>
+            <a class="btn btn-ghost" href="https://yandex.ru/maps/?rtext=~55.420735%2C43.820484&rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec reveal" data-sec="faq" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i class="fa-solid fa-circle"></i> Вопросы</span>
+        <h2>Частые вопросы</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>С какого возраста можно на батуты?</span><i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-a">На детскую площадку — с 2 лет вместе с сопровождающим. На большую арену — с 6 лет, для малышей есть отдельные батуты с низкой сеткой.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Нужна ли своя обувь?</span><i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-a">Приходите в удобной одежде и возьмите носки. Обувь снимается — на арене прыгают в носках или босиком.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Можно ли отметить день рождения?</span><i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-a">Да, у нас есть комната для праздников: стол, место для торта и музыка. Арена бронируется отдельно или вместе с комнатой.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Как забронировать время?</span><i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-a">Нажмите «Забронировать», выберите услуги, дату и время, оставьте имя и телефон. Администратор подтвердит заявку звонком.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Есть ли парковка?</span><i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-a">Да, рядом с центром есть места для парковки. Точную схему подскажет администратор.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="sec reveal" data-sec="cta" id="cta">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2>Свободное время на арене есть — займите его</h2>
+          <p>Оставьте заявку: мы перезвоним, подтвердим время и подскажем, что взять с собой. На один номер — одна заявка.</p>
+          <div class="cta-actions">
+            <button class="btn btn-lg btn-sun" type="button" data-open-booking>Забронировать</button>
+            <a class="btn btn-ghost btn-lg" href="tel:+79000000000">Позвонить</a>
+          </div>
+        </div>
+        <div class="cta-photo"><img data-ph="party:900" alt="Праздник в батутном центре" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===================== УСЛУГИ И ЦЕНЫ ===================== -->
+<main id="pageUslugi" data-page="services" hidden>
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i class="fa-solid fa-circle"></i> Прайс с 01.01.2027</span>
+        <h2>Цены на услуги</h2>
+        <p>Будни и выходные указаны через дробь. В стоимость входит посещение арены и страховка.</p>
+      </div>
+      <div class="price-grid" id="priceBoard"></div>
+      <p class="price-note">Цены указаны в рублях. В выходные и праздничные дни действуют цены «выходного дня». <span><!-- TODO: уточнить у заказчика --></span></p>
+
+      <div class="sec-head" style="margin-top:56px">
+        <span class="eyebrow"><i class="fa-solid fa-circle"></i> Дополнительно</span>
+        <h2>Доп. услуги</h2>
+      </div>
+      <div class="price-grid" id="extraBoard"></div>
+    </div>
+  </section>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="ftr">
+  <div class="ftr-in">
+    <div>
+      <div class="logo">
+        <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#logoMark"></use></svg>
+        <span class="logo-txt"><b>НЕБО</b><i>батутный центр · Арзамас</i></span>
+      </div>
+      <p>16 батутов, поролоновая яма, лабиринт, тренировки с инструктором и комната для праздников. Крытая арена, работаем каждый день с 10:00 до 21:00.</p>
+    </div>
+    <div>
+      <h4>Разделы</h4>
+      <div class="ftr-links">
+        <a href="#about" data-nav="about"><i class="fa-solid fa-circle" style="font-size:6px"></i> О центре</a>
+        <a href="#formats" data-nav="formats"><i class="fa-solid fa-circle" style="font-size:6px"></i> Форматы</a>
+        <a href="#gallery" data-nav="gallery"><i class="fa-solid fa-circle" style="font-size:6px"></i> Галерея</a>
+        <a href="#reviews" data-nav="reviews"><i class="fa-solid fa-circle" style="font-size:6px"></i> Отзывы</a>
+        <a href="#uslugi" data-nav="services"><i class="fa-solid fa-circle" style="font-size:6px"></i> Услуги и цены</a>
+        <a href="#certs" data-nav="certs"><i class="fa-solid fa-circle" style="font-size:6px"></i> Сертификаты</a>
+        <a href="#map" data-nav="map"><i class="fa-solid fa-circle" style="font-size:6px"></i> Как добраться</a>
+      </div>
+    </div>
+    <div>
+      <h4>Контакты</h4>
+      <div class="ftr-links">
+        <a href="tel:+79000000000"><i class="fa-solid fa-phone"></i> +7 (900) 000-00-00</a>
+        <a href="tel:+79100000000"><i class="fa-solid fa-phone"></i> +7 (910) 000-00-00</a>
+        <a href="https://vk.ru/arzamas_batut" target="_blank" rel="noopener"><i class="fa-brands fa-vk"></i> Группа ВКонтакте</a>
+        <a href="https://wa.me/79000000000" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        <a href="https://t.me/+79000000000" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i> Telegram</a>
+        <span><i class="fa-regular fa-clock"></i> 10:00–21:00 ежедневно</span>
+      </div>
+    </div>
+  </div>
+  <div class="ftr-bot">
+    <span>© <span id="year">2026</span> Батутный центр «НЕБО», Арзамас</span>
+    <span><a href="#" data-open-privacy>Политика конфиденциальности</a></span>
+  </div>
+</footer>
+
+<button id="adminFab" hidden aria-hidden="true" tabindex="-1" type="button"></button>
+<button class="fab" id="adminFab2" type="button"><i class="fa-solid fa-user-shield"></i> Для сотрудников</button>
+
+<!-- ===================== БРОНИРОВАНИЕ ===================== -->
+<div class="overlay" id="bookingModal" aria-hidden="true">
+  <div class="modal booking-shell" role="dialog" aria-modal="true" aria-labelledby="bkTitle">
+    <div class="booking-head">
+      <div class="bk-head-top">
+        <span class="bk-badge"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#logoMark"></use></svg> Бронирование</span>
+        <button class="icon-btn" type="button" data-close-modal aria-label="Закрыть"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <h3 id="bkTitle">Бронь в «НЕБО»</h3>
+      <div class="bk-steps" id="bkSteps">
+        <div class="bk-step is-active" data-step-dot="1"><b>1</b><span>Услуги</span></div>
+        <div class="bk-step" data-step-dot="2"><b>2</b><span>Дата и время</span></div>
+        <div class="bk-step" data-step-dot="3"><b>3</b><span>Контакты</span></div>
+      </div>
+    </div>
+
+    <div class="booking-body" id="bkBody">
+      <!-- ШАГ 1 -->
+      <section class="bk-pane" data-bk-step="1">
+        <p class="bk-hint">Выберите одну или несколько услуг. У каждой — своя длительность. Нажмите на длительность, чтобы добавить или убрать услугу.</p>
+        <div class="bk-label"><i class="fa-solid fa-list-check"></i> Услуги</div>
+        <div class="tar-list" id="tariffPicker"></div>
+        <div class="bk-items" id="bkItems"></div>
+      </section>
+
+      <!-- ШАГ 2 -->
+      <section class="bk-pane" data-bk-step="2" hidden>
+        <div class="bk-label"><i class="fa-regular fa-calendar"></i> Дата</div>
+        <div class="cal-head">
+          <button class="icon-btn" type="button" id="bkCalPrev" aria-label="Предыдущий месяц"><i class="fa-solid fa-chevron-left"></i></button>
+          <span class="cal-title" id="bkCalTitle">—</span>
+          <button class="icon-btn" type="button" id="bkCalNext" aria-label="Следующий месяц"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+        <div class="cal-grid" id="bkCalGrid"></div>
+        <div class="bk-label"><i class="fa-regular fa-clock"></i> Время</div>
+        <div id="bkSlots"></div>
+        <div class="bk-label"><i class="fa-solid fa-users"></i> Сколько гостей</div>
+        <div class="guests" id="bkGuests"></div>
+      </section>
+
+      <!-- ШАГ 3 -->
+      <section class="bk-pane" data-bk-step="3" hidden>
+        <div class="fld">
+          <span>Имя</span>
+          <input id="bkName" type="text" maxlength="9" inputmode="text" autocomplete="given-name" placeholder="Например: Анна">
+          <span class="fld-hint">Только буквы, максимум 9 букв. Цифры и символы не принимаются.</span>
+        </div>
+        <div class="fld">
+          <span>Телефон</span>
+          <input id="bkPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (900) 123-45-67">
+          <span class="fld-hint">Один номер — одна заявка. Администратор перезвонит для подтверждения.</span>
+        </div>
+        <div class="fld">
+          <span>Комментарий (необязательно)</span>
+          <textarea id="bkComment" placeholder="Например: день рождения, нужна комната для торта"></textarea>
+        </div>
+        <label class="chk">
+          <input id="bkAgree" type="checkbox">
+          <span>Согласен с <a href="#" data-open-privacy>политикой конфиденциальности</a> и обработкой персональных данных</span>
+        </label>
+      </section>
+    </div>
+
+    <div class="booking-foot">
+      <div class="bk-sum" id="bkSummary"></div>
+      <div class="bk-err" id="bkErr" hidden></div>
+      <div class="bk-actions">
+        <button class="btn btn-ghost" id="bkBack" type="button" hidden>Назад</button>
+        <button class="btn" id="bkNext" type="button">Далее</button>
+        <button class="btn" id="bkSubmit" type="button" hidden>Подать заявку</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== УСПЕХ ===================== -->
+<div class="overlay" id="bookingDone" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="doneTitle">
+    <div class="done-head">
+      <svg class="done-logo" viewBox="0 0 64 64" aria-hidden="true"><use href="#logoMark"></use></svg>
+      <h3 id="doneTitle">Заявка принята!</h3>
+      <p>Администратор перезвонит, чтобы подтвердить время. Если планы изменились — просто скажите об этом по телефону.</p>
+    </div>
+    <div class="booking-body">
+      <div class="done-info" id="doneInfo"></div>
+      <div class="route-map">
+        <svg class="route-svg" viewBox="0 0 300 110" aria-hidden="true">
+          <defs>
+            <linearGradient id="routeGrad" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#3b8fd6"/>
+              <stop offset="1" stop-color="#7b5cff"/>
+            </linearGradient>
+          </defs>
+          <path class="route-bg" d="M26 86 H150 V24 H276"/>
+          <path class="route-line" id="routePath" d="M26 86 H150 V24 H276"/>
+          <circle class="route-dot" r="5">
+            <animateMotion id="routeAnim" dur="4.2s" repeatCount="indefinite" rotate="auto">
+              <mpath href="#routePath"/>
+            </animateMotion>
+          </circle>
+        </svg>
+        <div class="route-steps">
+          <span data-route-step="0">Вход</span>
+          <span data-route-step="1">Лестница</span>
+          <span data-route-step="2">2 этаж</span>
+        </div>
+      </div>
+    </div>
+    <div class="booking-foot">
+      <div class="bk-actions">
+        <button class="btn" type="button" data-close-modal>Отлично</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== ПОЛИТИКА ===================== -->
+<div class="overlay" id="privacyModal" aria-hidden="true">
+  <div class="modal privacy-shell" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
+    <div class="privacy-head">
+      <h3 id="privacyTitle" style="font-size:18px">Политика конфиденциальности</h3>
+      <button class="icon-btn" type="button" data-close-modal aria-label="Закрыть"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="privacy-body">
+      <p>Батутный центр «НЕБО» (г. Арзамас) уважает ваше право на приватность. Ниже — как мы обрабатываем данные, которые вы оставляете в форме бронирования.</p>
+      <h4>Какие данные мы собираем</h4>
+      <p>Имя, телефон, дату и время визита, состав услуг и комментарий к заявке.</p>
+      <h4>Зачем</h4>
+      <p>Чтобы подтвердить бронирование, связаться с вами и вести учёт посещений. Данные хранятся в браузере устройства и используются только сотрудниками центра.</p>
+      <h4>Передача третьим лицам</h4>
+      <p>Мы не продаём и не передаём ваши данные третьим лицам, кроме случаев, предусмотренных законом.</p>
+      <h4>Ваши права</h4>
+      <p>Вы можете запросить удаление своих данных, позвонив по телефону +7 (900) 000-00-00 или написав в группу ВКонтакте.</p>
+      <p><!-- TODO: уточнить у заказчика реквизиты оператора и юридический адрес --></p>
+    </div>
+    <div class="privacy-foot">
+      <button class="btn btn-block" type="button" data-close-modal>Понятно</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== ВХОД ДЛЯ СОТРУДНИКОВ ===================== -->
+<div class="overlay" id="adminLogin" aria-hidden="true">
+  <div class="modal auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <div class="auth-card">
+      <div class="auth-aurora"></div>
+      <button class="icon-btn auth-close" type="button" data-close-modal aria-label="Закрыть"><i class="fa-solid fa-xmark"></i></button>
+      <div class="auth-badge"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#logoMark"></use></svg></div>
+      <h3 id="authTitle">Панель для сотрудников</h3>
+      <p class="auth-sub">Вход по логину, почте или телефону</p>
+      <form id="adminLoginForm" novalidate>
+        <label class="fld"><span>Логин / почта / телефон</span>
+          <input id="loginUser" type="text" autocomplete="username" placeholder="Например: Alexey">
+        </label>
+        <label class="fld"><span>Пароль</span>
+          <input id="loginPass" type="password" autocomplete="current-password" placeholder="Пароль">
+        </label>
+        <div class="auth-err" id="loginErr" hidden></div>
+        <button class="btn btn-block" type="submit">Войти</button>
+        <button class="link-btn" type="button" id="forgotLink">Сброс пароля</button>
+      </form>
+      <p class="auth-note"><i class="fa-solid fa-shield-halved"></i> Доступ только для сотрудников. При первом входе устройство привязывается к аккаунту.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== СБРОС ПАРОЛЯ ===================== -->
+<div class="overlay" id="resetModal" aria-hidden="true">
+  <div class="modal auth-modal" role="dialog" aria-modal="true" aria-labelledby="rstTitle">
+    <div class="auth-card">
+      <div class="auth-aurora"></div>
+      <button class="icon-btn auth-close" type="button" data-close-modal aria-label="Закрыть"><i class="fa-solid fa-xmark"></i></button>
+      <h3 id="rstTitle">Сброс пароля</h3>
+
+      <div class="rst-step is-on" data-rst="1">
+        <p class="auth-sub">Укажите телефон или почту, привязанные к аккаунту сотрудника.</p>
+        <label class="fld"><span>Телефон или почта</span>
+          <input id="rstContact" type="text" placeholder="+7 (900) 000-00-00 или mail@example.ru">
+        </label>
+        <div class="auth-err" id="rstMsg1" hidden></div>
+        <button class="btn btn-block" type="button" data-rst-act="send">Отправить код</button>
+      </div>
+
+      <div class="rst-step" data-rst="2">
+        <p class="auth-sub">Введите код из сообщения. Код действует 10 минут.</p>
+        <div class="rst-demo" id="rstDemo" hidden></div>
+        <label class="fld"><span>Код подтверждения</span>
+          <input id="rstCode" type="text" inputmode="numeric" maxlength="6" placeholder="6 цифр">
+        </label>
+        <div class="auth-err" id="rstMsg2" hidden></div>
+        <button class="btn btn-block" type="button" data-rst-act="verify">Подтвердить</button>
+        <button class="rst-back link-btn" type="button" data-rst-back>Назад</button>
+      </div>
+
+      <div class="rst-step" data-rst="3">
+        <p class="auth-sub">Придумайте новый пароль: не меньше 6 символов.</p>
+        <label class="fld"><span>Новый пароль</span>
+          <input id="rstPass1" type="password" autocomplete="new-password" placeholder="Не меньше 6 символов">
+        </label>
+        <label class="fld"><span>Повторите пароль</span>
+          <input id="rstPass2" type="password" autocomplete="new-password" placeholder="Ещё раз">
+        </label>
+        <div class="auth-err" id="rstMsg3" hidden></div>
+        <button class="btn btn-block" type="button" data-rst-act="save">Сохранить пароль</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== ПАНЕЛЬ УПРАВЛЕНИЯ ===================== -->
+<div class="overlay" id="adminPanel" aria-hidden="true">
+  <div class="modal adm-modal" role="dialog" aria-modal="true" aria-labelledby="admTitle">
+    <div class="adm-shell">
+      <div class="adm-head">
+        <div class="adm-head-l">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#logoMark"></use></svg>
+          <div><b id="admTitle">Панель управления</b><span id="admWho">—</span></div>
+        </div>
+        <button class="icon-btn" id="admClose" type="button" aria-label="Закрыть"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="adm-tabs" id="admTabs">
+        <button type="button" data-adm-tab="cal" data-perm="cal">Календарь</button>
+        <button type="button" data-adm-tab="list" data-perm="list">Заявки</button>
+        <button type="button" data-adm-tab="reports" data-perm="reports">Отчёты</button>
+        <button type="button" data-adm-tab="staff" data-perm="staff">Доступы</button>
+        <button type="button" data-adm-tab="site" data-perm="site">Сайт</button>
+        <button type="button" data-adm-tab="set" data-perm="set">Настройки</button>
+      </div>
+
+      <div class="adm-body" id="admBody">
+        <!-- КАЛЕНДАРЬ -->
+        <section class="adm-pane" data-pane="cal">
+          <div class="adm-box">
+            <div class="adm-cal-head">
+              <button class="icon-btn" type="button" id="admCalPrev" aria-label="Предыдущий месяц"><i class="fa-solid fa-chevron-left"></i></button>
+              <span class="adm-cal-title" id="admCalTitle">—</span>
+              <button class="icon-btn" type="button" id="admCalNext" aria-label="Следующий месяц"><i class="fa-solid fa-chevron-right"></i></button>
+              <button class="btn btn-sm btn-ghost" type="button" id="admCalToday">Сегодня</button>
+            </div>
+            <div class="adm-cal-grid" id="admCalGrid"></div>
+          </div>
+          <div class="adm-box">
+            <div class="adm-day-head">
+              <b id="admDayTitle">—</b>
+              <span id="admDayStatus"></span>
+            </div>
+            <div id="admDaySlots"></div>
+            <div id="admDayList"></div>
+          </div>
+        </section>
+
+        <!-- ЗАЯВКИ -->
+        <section class="adm-pane" data-pane="list" hidden>
+          <div class="adm-box">
+            <div class="site-grid" style="margin-bottom:14px">
+              <div class="sfld"><label for="admSearch">Поиск</label><input id="admSearch" type="search" placeholder="Имя, телефон, номер заявки"></div>
+              <div class="sfld"><label for="admFilter">Фильтр</label>
+                <select id="admFilter">
+                  <option value="all">Все заявки</option>
+                  <option value="new">Новые</option>
+                  <option value="confirmed">Подтверждённые</option>
+                  <option value="cancelled">Отменённые</option>
+                  <option value="today">Сегодня</option>
+                  <option value="upcoming">Предстоящие</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn btn-sm btn-ghost" type="button" id="exportCsv"><i class="fa-solid fa-file-csv"></i> Экспорт CSV</button>
+          </div>
+          <div class="tbl-wrap">
+            <table class="adm-tbl">
+              <thead>
+                <tr><th>Дата и время</th><th>Гость</th><th>Услуги</th><th>Гостей</th><th>Сумма</th><th>Статус</th><th>Действия</th></tr>
+              </thead>
+              <tbody id="admTableBody"></tbody>
+            </table>
+          </div>
+          <div class="adm-empty" id="admEmpty" hidden>Заявок не найдено.</div>
+        </section>
+
+        <!-- ОТЧЁТЫ -->
+        <section class="adm-pane" data-pane="reports" hidden>
+          <div id="admReports"></div>
+        </section>
+
+        <!-- ДОСТУПЫ -->
+        <section class="adm-pane" data-pane="staff" hidden>
+          <div class="adm-box">
+            <h4><i class="fa-solid fa-user-plus"></i> Добавить сотрудника</h4>
+            <form id="staffForm" novalidate>
+              <div class="site-grid">
+                <div class="sfld"><label for="staffLogin">Логин</label><input id="staffLogin" type="text" placeholder="Alexey" autocomplete="off"></div>
+                <div class="sfld"><label for="staffRole">Роль</label><select id="staffRole"></select></div>
+                <div class="sfld"><label for="staffName">Имя</label><input id="staffName" type="text" placeholder="Алексей" autocomplete="off"></div>
+                <div class="sfld"><label for="staffPin">Пароль (от 6 символов)</label><input id="staffPin" type="text" placeholder="Не меньше 6 символов" autocomplete="off"></div>
+                <div class="sfld"><label for="staffEmail">Почта</label><input id="staffEmail" type="email" placeholder="mail@example.ru" autocomplete="off"></div>
+                <div class="sfld"><label for="staffPhone">Телефон</label><input id="staffPhone" type="tel" placeholder="+7 (900) 000-00-00" autocomplete="off"></div>
+              </div>
+              <div id="staffMsg"></div>
+              <button class="btn btn-sm" type="submit" style="margin-top:12px"><i class="fa-solid fa-plus"></i> Добавить</button>
+            </form>
+          </div>
+          <div class="adm-box">
+            <h4><i class="fa-solid fa-users-gear"></i> Сотрудники</h4>
+            <div id="admStaffList"></div>
+          </div>
+          <div class="adm-box" id="staffPinBlock" hidden>
+            <h4><i class="fa-solid fa-key"></i> Новый пароль для <span id="staffPinWho"></span></h4>
+            <div class="site-grid">
+              <div class="sfld"><label for="staffPinInput">Пароль (от 6 символов)</label><input id="staffPinInput" type="text" autocomplete="off"></div>
+            </div>
+            <div id="staffPinMsg"></div>
+            <div class="adm-acts" style="margin-top:12px">
+              <button class="btn btn-sm" type="button" id="staffPinSave">Сохранить</button>
+              <button class="btn btn-sm btn-ghost" type="button" id="staffPinCancel">Отмена</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- САЙТ -->
+        <section class="adm-pane" data-pane="site" hidden>
+          <div class="adm-box">
+            <h4><i class="fa-solid fa-table-columns"></i> Разделы сайта</h4>
+            <p class="adm-sub">Снимите галочку — раздел исчезнет с сайта и из меню.</p>
+            <div class="site-sections" id="siteSections"></div>
+          </div>
+          <div class="adm-box">
+            <h4><i class="fa-solid fa-tags"></i> Цены на услуги</h4>
+            <p class="adm-sub">Будни / выходные. Изменения применяются после нажатия «Сохранить».</p>
+            <div id="priceEditor"></div>
+          </div>
+          <div class="adm-box">
+            <h4><i class="fa-solid fa-square-plus"></i> Добавить ценник</h4>
+            <form id="cpForm" novalidate>
+              <div class="site-grid">
+                <div class="sfld"><label for="cpTitle">Название</label><input id="cpTitle" type="text" placeholder="Например: Шкафчик"></div>
+                <div class="sfld"><label for="cpPrice">Цена, ₽</label><input id="cpPrice" type="number" min="0" step="10" placeholder="100"></div>
+              </div>
+              <div class="sfld" style="margin-top:10px"><label for="cpNote">Примечание</label><input id="cpNote" type="text" placeholder="Необязательно"></div>
+              <button class="btn btn-sm" type="submit" style="margin-top:12px"><i class="fa-solid fa-plus"></i> Добавить ценник</button>
+            </form>
+            <div id="cpList" style="margin-top:14px"></div>
+          </div>
+          <div class="adm-acts">
+            <button class="btn" type="button" data-site-save id="siteSave"><i class="fa-solid fa-floppy-disk"></i> Сохранить</button>
+          </div>
+          <div id="siteMsg"></div>
+        </section>
+
+        <!-- НАСТРОЙКИ -->
+        <section class="adm-pane" data-pane="set" hidden>
+          <div class="adm-box">
+            <h4><i class="fa-solid fa-user-lock"></i> Аккаунт</h4>
+            <p class="adm-sub">Вы вошли как <b id="pwWho">—</b></p>
+            <form id="pwForm" novalidate>
+              <div class="site-grid">
+                <div class="sfld"><label for="pwOld">Текущий пароль</label><input id="pwOld" type="password" autocomplete="current-password"></div>
+                <div class="sfld"><label for="pwNew">Новый пароль (от 6 символов)</label><input id="pwNew" type="password" autocomplete="new-password"></div>
+              </div>
+              <div id="pwMsg"></div>
+              <button class="btn btn-sm" type="submit" style="margin-top:12px">Сменить пароль</button>
+            </form>
+          </div>
+          <div class="adm-box">
+            <h4><i class="fa-solid fa-database"></i> Данные</h4>
+            <div class="set-row">
+              <div><b>Экспорт заявок</b><span>Файл CSV со всеми заявками</span></div>
+              <button class="btn btn-sm btn-ghost" type="button" id="exportCsv2" hidden></button>
+            </div>
+            <div class="set-row">
+              <div><b>Резервная копия</b><span>JSON с заявками и сотрудниками</span></div>
+              <div class="adm-acts">
+                <button class="btn btn-sm btn-ghost" type="button" id="exportJson">Скачать JSON</button>
+                <button class="btn btn-sm btn-ghost" type="button" id="exportJson2">Скачать ещё раз</button>
+              </div>
+            </div>
+            <div class="set-row">
+              <div><b>Импорт из JSON</b><span>Заявки из резервной копии добавятся к текущим</span></div>
+              <div class="adm-acts">
+                <button class="btn btn-sm btn-ghost" type="button" id="importJsonBtn">Выбрать файл</button>
+                <input id="admImportJson" type="file" accept="application/json,.json" hidden>
+              </div>
+            </div>
+            <div class="set-row">
+              <div><b>Демо-данные</b><span>Сбросить заявки и вернуть пример</span></div>
+              <button class="btn btn-sm btn-danger" type="button" id="resetDemo">Сбросить</button>
+            </div>
+            <div id="setMsg"></div>
+          </div>
+          <div class="adm-box">
+            <h4><i class="fa-solid fa-circle-info"></i> О панели</h4>
+            <p class="adm-sub">Роли: владелец — полный доступ, администратор — календарь, заявки и отчёты, инструктор — заявки и отчёты без изменения. Сбросить привязку устройства может только владелец в разделе «Доступы».</p>
+          </div>
+          <button class="btn btn-ghost" type="button" id="admLogout"><i class="fa-solid fa-right-from-bracket"></i> Выйти из панели</button>
+        </section>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="toasts" aria-live="polite"></div>
+
+<!-- ===================== ЛОГО ===================== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#63b4ec"/>
+      <stop offset=".55" stop-color="#2a78c8"/>
+      <stop offset="1" stop-color="#7b5cff"/>
+    </linearGradient>
+    <linearGradient id="lgB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffe2ab"/>
+      <stop offset=".5" stop-color="#ffc768"/>
+      <stop offset="1" stop-color="#e79a2f"/>
+    </linearGradient>
+  </defs>
+  <symbol id="logoMark" viewBox="0 0 64 64">
+    <rect x="0" y="0" width="64" height="64" rx="18" fill="url(#lgA)"/>
+    <circle cx="47" cy="15" r="12" fill="#ffffff" opacity=".10"/>
+    <circle cx="17" cy="49" r="9" fill="#ffffff" opacity=".08"/>
+    <circle cx="32" cy="32" r="22.5" fill="none" stroke="#ffffff" stroke-opacity=".28" stroke-width="1.6"/>
+    <path d="M22.5 19.5v13.2M41.5 19.5v13.2" stroke="#f4f9fe" stroke-width="6.4" stroke-linecap="round"/>
+    <rect x="15.6" y="30.2" width="32.8" height="6" rx="3" fill="url(#lgB)"/>
+    <path d="M23.5 39.2l-5 10.4M40.5 39.2l5 10.4" stroke="#f4f9fe" stroke-width="4.4" stroke-linecap="round"/>
+    <circle cx="32" cy="13.4" r="3.6" fill="#ffc768"/>
+    <path d="M52 34l1.6 3.4L57 39l-3.4 1.6L52 44l-1.6-3.4L47 39l3.4-1.6z" fill="#ffe2ab" opacity=".9"/>
+  </symbol>
+</svg>
+
+<script>
+(function(){
+'use strict';
+
+/* ===================== HELPERS ===================== */
+const $ = (s,r) => (r||document).querySelector(s);
+const $$ = (s,r) => Array.from((r||document).querySelectorAll(s));
+function safe(fn){
+  return function(){
+    try{ return fn.apply(this,arguments); }
+    catch(e){ console.warn('[НЕБО]', e); }
+  };
+}
+function esc(v){
+  return String(v==null?'':v).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+function money(n){ return Number(n||0).toLocaleString('ru-RU'); }
+function reduced(){ return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; }
+function pad2(n){ return (n<10?'0':'')+n; }
+function toast(msg){
+  const box = $('#toasts'); if(!box) return;
+  const t = document.createElement('div');
+  t.className = 'toast'; t.textContent = msg;
+  box.appendChild(t);
+  setTimeout(()=>{ t.style.opacity='0'; t.style.transform='translate3d(0,10px,0)'; setTimeout(()=>t.remove(),320); }, 3200);
+}
+
+/* ===================== CONSTANTS ===================== */
+const STORAGE_KEY = 'nebo_arzamas_bookings_v3';
+const PIN_KEY = 'nebo_admin_pin_v3';
+const DEFAULT_PIN = '1234';
+const SESSION_KEY = 'nebo_admin_ok_v3';
+const SEED_KEY = 'nebo_arzamas_seeded_v3';
+const STAFF_KEY = 'nebo_staff_v3';
+const CONTENT_KEY = 'nebo_content_v1';
+const HWID_KEY = 'nebo_hwid_v1';
+const RESET_KEY = 'nebo_reset_code_v1';
+
+const SERVER_LOGIN = 'vini';
+const SERVER_PASS = 'Mopil2211198212345!@!@!';
+const PHONE_TEXT = '+7 (900) 000-00-00';
+const ALT_PHONE = '+7 (910) 000-00-00';
+const WA = '79000000000';
+const VK_URL = 'https://vk.ru/arzamas_batut';
+const VK_GROUP_ID = '127393935';
+
+const TIME_SLOTS = ['10:00','11:30','13:00','14:30','16:00','17:30','19:00','20:30'];
+const SLOT_CAPACITY = 4;
+const LEAD_MIN = 30;
+const BOOK_HORIZON = 60;
+const OPEN_MIN = 600;
+const CLOSE_MIN = 1260;
+
+const ST_LABEL = {new:'Новая', confirmed:'Подтверждена', cancelled:'Отменена'};
+const ROLE_LABEL = {owner:'Владелец', admin:'Администратор', instructor:'Инструктор'};
+const ROLE_OPTIONS = [['admin','Администратор'],['instructor','Инструктор'],['owner','Владелец']];
+const ROLE_PERMS = {
+  owner:['cal','list','reports','staff','site','set'],
+  admin:['cal','list','reports'],
+  instructor:['list','reports']
+};
+const TELEGRAM_CONFIG = {enabled:false, botToken:'', chatId:''};
+
+const SITE_SECTIONS = [
+  ['about','О центре'],
+  ['formats','Форматы'],
+  ['gallery','Галерея'],
+  ['reviews','Отзывы'],
+  ['certs','Сертификаты'],
+  ['map','Как добраться'],
+  ['faq','Частые вопросы'],
+  ['cta','Блок «Забронировать»']
+];
+const DEFAULT_SECTIONS = {about:true, formats:true, gallery:true, reviews:true, certs:true, map:true, faq:true, cta:true};
+
+const PRESETS = {
+  room:['room','60-big'],
+  rent:['rent','60'],
+  family:['family','60-1'],
+  single:['single','60']
+};
+
+/* ===================== NAME RULES ===================== */
+const NAME_MAX = 9;
+const NAME_RE = /^[А-Яа-яЁёA-Za-z]+$/;
+function cleanName(v){
+  return String(v||'').replace(/[^А-Яа-яЁёA-Za-z]/g,'').slice(0,NAME_MAX);
+}
+function nameHasDigits(v){ return /\d/.test(String(v||'')); }
+
+/* ===================== SERVICES / PRICES ===================== */
+const SERVICES = [
+  {id:'single', title:'Свободное посещение', sub:'Батуты, поролоновая яма, лабиринт', ico:'fa-person-running', durs:[
+    {id:'30', label:'30 минут', wd:400, we:450, per:1},
+    {id:'60', label:'60 минут', wd:550, we:650, per:1},
+    {id:'120', label:'120 минут', wd:850, we:1100, per:1},
+    {id:'day', label:'Безлимит до закрытия', wd:1300, we:1300, per:1}
+  ]},
+  {id:'playground', title:'Детская площадка', sub:'Для малышей 2–6 лет', ico:'fa-shapes', note:'Сопровождающий — 200 ₽.', durs:[
+    {id:'day', label:'Безлимит до закрытия', wd:650, we:650, per:1}
+  ]},
+  {id:'combo', title:'Детская площадка + батуты', sub:'Малыш и взрослый на арене', ico:'fa-children', durs:[
+    {id:'60', label:'60 минут', wd:750, we:850, per:1}
+  ]},
+  {id:'training', title:'Тренировка с инструктором', sub:'Персональная работа', ico:'fa-user-shield', durs:[
+    {id:'60-1', label:'60 минут · 1 гость', wd:1600, we:1600, per:1},
+    {id:'60-2', label:'60 минут · 2 гостя', wd:2600, we:2600, per:2}
+  ]},
+  {id:'group', title:'Групповая тренировка', sub:'Мини-группа от 3 человек', ico:'fa-users', minGuests:3, durs:[
+    {id:'60', label:'60 минут', wd:750, we:750, per:1}
+  ]},
+  {id:'family', title:'Семейное занятие', sub:'Родители и дети вместе', ico:'fa-house-chimney-user', durs:[
+    {id:'60-1', label:'60 минут · 2 гостя', wd:1450, we:1650, per:2},
+    {id:'60-2', label:'60 минут · 4 гостя', wd:1800, we:2200, per:4}
+  ]},
+  {id:'acro', title:'Акробатика', sub:'Секция на батутах', ico:'fa-person-falling', durs:[
+    {id:'60', label:'60 минут', wd:850, we:850, per:1}
+  ]},
+  {id:'fitness', title:'Фитнес на батутах', sub:'Кардио-тренировка', ico:'fa-heart-pulse', durs:[
+    {id:'60', label:'60 минут', wd:850, we:850, per:1}
+  ]},
+  {id:'rent', title:'Аренда батутной зоны', sub:'Вся арена в вашем распоряжении', ico:'fa-key', note:'Выходные — по договорённости с администратором.', durs:[
+    {id:'60', label:'60 минут', wd:12000, we:12000, per:0}
+  ]},
+  {id:'room', title:'Комната для праздников', sub:'Отдельная комната с зоной стола', ico:'fa-cake-candles', durs:[
+    {id:'60-big', label:'60 минут · большая комната', wd:1500, we:1500, per:0},
+    {id:'60-small', label:'60 минут · маленькая комната', wd:1000, we:1000, per:0}
+  ]}
+];
+
+const EXTRAS = [
+  {id:'sections', title:'Спортивные секции', sub:'Набор в группы', ico:'fa-medal', bookable:false, note:'Запись и оплата — на ресепшене.', durs:[
+    {id:'4', label:'4 занятия', wd:2600, we:2600, per:1},
+    {id:'8', label:'8 занятий', wd:4300, we:4300, per:1}
+  ]},
+  {id:'table', title:'Настольный теннис', sub:'Стол и инвентарь', ico:'fa-table-tennis-paddle-ball', durs:[
+    {id:'60', label:'60 минут', wd:300, we:300, per:0}
+  ]},
+  {id:'tir', title:'Тир', sub:'Страйкбольный', ico:'fa-bullseye', durs:[
+    {id:'20', label:'20 минут', wd:250, we:250, per:0}
+  ]}
+];
+
+const ALL_SERVICES = SERVICES.concat(EXTRAS);
+const BOOKABLE = SERVICES.concat(EXTRAS.filter(e => e.bookable !== false));
+
+function svc(id){ return ALL_SERVICES.find(s => s.id === id) || null; }
+function durOf(s, durId){ if(!s) return null; return s.durs.find(d => d.id === durId) || null; }
+function minGuestsFor(sid){ const s = svc(sid); return (s && s.minGuests) ? s.minGuests : 1; }
+function isWeekend(iso){
+  const d = parseISO(iso);
+  if(!d) return false;
+  const w = d.getDay();
+  return w === 0 || w === 6;
+}
+function priceOf(sid, durId, wdwe){
+  const s = svc(sid), d = durOf(s, durId);
+  if(!s || !d) return 0;
+  return wdwe === 'we' ? d.we : d.wd;
+}
+function priceNow(s, d, iso){ return (s && d) ? (isWeekend(iso) ? d.we : d.wd) : 0; }
+function calcItem(s, d, guests, iso){
+  if(!s || !d) return 0;
+  const base = priceNow(s, d, iso);
+  if(d.per === 0) return base;
+  const groups = Math.max(1, Math.ceil(Math.max(1, guests) / d.per));
+  return base * groups;
+}
+
+/* ===================== DATES ===================== */
+function todayISO(d){
+  const t = d || new Date();
+  return t.getFullYear() + '-' + pad2(t.getMonth()+1) + '-' + pad2(t.getDate());
+}
+function isoOf(d){ return d.getFullYear() + '-' + pad2(d.getMonth()+1) + '-' + pad2(d.getDate()); }
+function parseISO(iso){
+  if(!iso) return null;
+  const p = String(iso).split('-');
+  if(p.length !== 3) return null;
+  const d = new Date(Number(p[0]), Number(p[1])-1, Number(p[2]));
+  return isNaN(d.getTime()) ? null : d;
+}
+function dayISO(offset){
+  const d = new Date();
+  d.setDate(d.getDate() + (offset||0));
+  return isoOf(d);
+}
+function humanDate(iso){
+  const d = parseISO(iso);
+  if(!d) return String(iso||'');
+  const M = ['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
+  return d.getDate() + ' ' + M[d.getMonth()] + (d.getFullYear() !== new Date().getFullYear() ? ' ' + d.getFullYear() : '');
+}
+function monthTitle(d){
+  const M = ['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
+  return M[d.getMonth()] + ' ' + d.getFullYear();
+}
+
+/* ===================== PHOTOS ===================== */
+const PX = {
+  arena:'6571947', mat:'4964505', foam:'28499364', play:'27175456', kids:'39472520',
+  room:'8652621', party:'8104174', slide:'19875333', decor:'34260120',
+  confetti:'8104206', gym:'8430349'
+};
+const FB = {
+  arena:'mat', mat:'arena', foam:'play', play:'kids', kids:'slide',
+  room:'decor', party:'room', slide:'kids', decor:'room', confetti:'party', gym:'arena'
+};
+const ART_LABEL = {
+  arena:'Батутная арена', mat:'Батутная дорожка', foam:'Поролоновая яма', play:'Детская площадка',
+  kids:'Лабиринт', room:'Комната праздника', party:'День рождения', slide:'Игровая зона',
+  decor:'Оформление', confetti:'Праздник', gym:'Тренировки'
+};
+const SVC_PHOTO = {
+  single:'arena', playground:'play', combo:'foam', training:'gym', group:'slide',
+  family:'confetti', acro:'gym', fitness:'arena', rent:'mat', room:'room',
+  sections:'gym', table:'kids', tir:'kids'
+};
+
+function px(id, w){ return 'https://images.pexels.com/photos/' + id + '/pexels-photo-' + id + '.jpeg?auto=compress&cs=tinysrgb&w=' + w; }
+function wsrv(id, w){ return 'https://wsrv.nl/?url=images.pexels.com/photos/' + id + '/pexels-photo-' + id + '.jpeg&w=' + w + '&output=jpg&q=82&we&il'; }
+function stat(id, w){ return 'https://cdn.statically.io/img/images.pexels.com/photos/' + id + '/pexels-photo-' + id + '.jpeg?w=' + w; }
+
+function aTramps(y){
+  let s = '';
+  for(let i=0;i<3;i++){
+    const x = 40 + i*136;
+    s += '<rect x="'+x+'" y="'+y+'" width="112" height="32" rx="16" fill="#1d4a76"/>';
+    s += '<rect x="'+(x+7)+'" y="'+(y+7)+'" width="98" height="18" rx="9" fill="#2f6ba3"/>';
+    s += '<rect x="'+(x+16)+'" y="'+(y+26)+'" width="80" height="5" rx="2.5" fill="#ffc768" opacity=".85"/>';
+  }
+  return s;
+}
+function aCubes(y, cols){
+  let s = '';
+  for(let i=0;i<cols;i++){
+    const x = 30 + i*62, h = 24 + ((i*17) % 34);
+    s += '<rect x="'+x+'" y="'+(y-h)+'" width="48" height="'+h+'" rx="10" fill="'+(i%2 ? '#ff7ab8' : '#7b5cff')+'" opacity=".82"/>';
+  }
+  return s;
+}
+function aBalls(y){
+  const cs = ['#ffc768','#7b5cff','#ff7ab8'];
+  let s = '';
+  for(let i=0;i<7;i++){
+    s += '<circle cx="'+(52+i*60)+'" cy="'+(y + ((i%3)*11))+'" r="'+(9+(i%3)*3)+'" fill="'+cs[i%3]+'" opacity=".88"/>';
+  }
+  return s;
+}
+function aBalloons(){
+  const cs = ['#ffc768','#7b5cff','#ff7ab8','#93c8ee'];
+  let s = '';
+  for(let i=0;i<4;i++){
+    const cx = 70 + i*88, cy = 62 + ((i%2)*24);
+    s += '<ellipse cx="'+cx+'" cy="'+cy+'" rx="17" ry="21" fill="'+cs[i%4]+'" opacity=".9"/>';
+    s += '<path d="M'+cx+' '+(cy+21)+' q6 18 -4 34" stroke="#93c8ee" stroke-width="2" fill="none" opacity=".7"/>';
+  }
+  return s;
+}
+function aConfetti(){
+  const cs = ['#ffc768','#7b5cff','#ff7ab8','#93c8ee'];
+  let s = '';
+  for(let i=0;i<14;i++){
+    const x = 34 + ((i*71) % 420), y = 34 + ((i*53) % 150);
+    const r = (i*29) % 60 - 30;
+    s += '<rect x="'+x+'" y="'+y+'" width="9" height="15" rx="3" fill="'+cs[i%4]+'" opacity=".8" transform="rotate('+r+' '+x+' '+y+')"/>';
+  }
+  return s;
+}
+function aJumper(x, y, sc){
+  return '<g transform="translate('+x+','+y+') scale('+sc+')">' +
+    '<circle cx="0" cy="-28" r="7.5" fill="#ffc768"/>' +
+    '<path d="M0 -20 v15" stroke="#eaf2fa" stroke-width="5.2" stroke-linecap="round"/>' +
+    '<path d="M0 -14 l-12 -9 M0 -14 l12 -9" stroke="#eaf2fa" stroke-width="4.6" stroke-linecap="round"/>' +
+    '<path d="M0 -5 l-9 13 M0 -5 l9 13" stroke="#eaf2fa" stroke-width="4.6" stroke-linecap="round"/>' +
+    '</g>';
+}
+function aSlide(){
+  return '<path d="M300 74 q60 6 92 76" stroke="#7b5cff" stroke-width="18" fill="none" stroke-linecap="round" opacity=".7"/>' +
+    '<path d="M300 74 q60 6 92 76" stroke="#ffc768" stroke-width="5" fill="none" stroke-linecap="round" opacity=".7" stroke-dasharray="9 11"/>' +
+    '<rect x="286" y="52" width="34" height="14" rx="7" fill="#93c8ee" opacity=".8"/>';
+}
+
+const artCache = {};
+function art(key){
+  const k = ART_LABEL[key] ? key : 'arena';
+  if(artCache[k]) return artCache[k];
+  const label = ART_LABEL[k] || 'НЕБО';
+  let shapes = '';
+  if(k === 'foam') shapes = aTramps(140) + aCubes(232, 7) + aBalls(196);
+  else if(k === 'play') shapes = aTramps(150) + aBalls(214) + aJumper(238, 96, 1);
+  else if(k === 'kids' || k === 'slide') shapes = aSlide() + aBalls(206);
+  else if(k === 'room') shapes = aBalloons() + aConfetti() + aTramps(158);
+  else if(k === 'party' || k === 'confetti') shapes = aBalloons() + aConfetti() + aJumper(196, 104, 1);
+  else if(k === 'decor') shapes = aBalloons() + aConfetti();
+  else shapes = aTramps(142) + aJumper(240, 100, 1);
+
+  const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">' +
+    '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">' +
+    '<stop offset="0" stop-color="#17395c"/><stop offset="1" stop-color="#0c2540"/></linearGradient></defs>' +
+    '<rect width="480" height="320" fill="url(#g)"/>' +
+    '<circle cx="404" cy="58" r="76" fill="#3b8fd6" opacity=".16"/>' +
+    '<circle cx="64" cy="250" r="88" fill="#7b5cff" opacity=".12"/>' +
+    shapes +
+    '<rect x="0" y="252" width="480" height="68" fill="#08182a" opacity=".72"/>' +
+    '<text x="30" y="292" font-family="Unbounded, Verdana, sans-serif" font-size="17" font-weight="700" fill="#e9f3fc">' + esc(label) + '</text>' +
+    '</svg>';
+  const uri = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  artCache[k] = uri;
+  return uri;
+}
+
+function photoList(key, w){
+  const c = (content && content.photos && content.photos[key]) ? String(content.photos[key]) : '';
+  const baseId = PX[key] || PX.arena;
+  const fbKey = FB[key] || 'arena';
+  const fbId = PX[fbKey] || PX.arena;
+  const list = [];
+  if(c) list.push(c);
+  list.push(px(baseId, w), wsrv(baseId, w), stat(baseId, w), px(fbId, w), wsrv(fbId, w));
+  return list;
+}
+
+function hydratePhotos(root){
+  $$('img[data-ph]', root || document).forEach(img => {
+    if(img.dataset.phDone === '1') return;
+    img.dataset.phDone = '1';
+    const parts = String(img.dataset.ph || '').split(':');
+    const key = parts[0] || 'arena';
+    const w = parseInt(parts[1] || '900', 10) || 900;
+    const list = photoList(key, w);
+    const fbKey = FB[key] || 'arena';
+    let i = 0;
+    img.addEventListener('load', () => { img.classList.add('ph-ready'); });
+    img.addEventListener('error', () => {
+      i++;
+      if(i < list.length){ img.src = list[i]; }
+      else { img.src = art(fbKey); img.classList.add('ph-ready'); img.classList.add('ph-fallback'); }
+    });
+    img.src = art(key);
+    img.src = list[0];
+  });
+}
+
+/* ===================== CONTENT ===================== */
+let content = null;
+function defaultContent(){
+  return {sections:Object.assign({}, DEFAULT_SECTIONS), prices:{}, customPrices:[], photos:{}};
+}
+function loadContent(){
+  let raw = null;
+  try{ raw = JSON.parse(localStorage.getItem(CONTENT_KEY) || 'null'); }catch(e){ raw = null; }
+  content = defaultContent();
+  if(raw && typeof raw === 'object'){
+    if(raw.sections && typeof raw.sections === 'object'){
+      SITE_SECTIONS.forEach(([k]) => {
+        content.sections[k] = raw.sections[k] !== false;
+      });
+    }
+    if(raw.prices && typeof raw.prices === 'object') content.prices = raw.prices;
+    if(Array.isArray(raw.customPrices)) content.customPrices = raw.customPrices;
+    if(raw.photos && typeof raw.photos === 'object') content.photos = raw.photos;
+  }
+  applyStoredPrices();
+}
+function applyStoredPrices(){
+  if(!content || !content.prices) return;
+  ALL_SERVICES.forEach(s => {
+    s.durs.forEach(d => {
+      const k = s.id + '|' + d.id;
+      const v = content.prices[k];
+      if(v && typeof v === 'object'){
+        if(Number.isFinite(Number(v.wd))) d.wd = Number(v.wd);
+        if(Number.isFinite(Number(v.we))) d.we = Number(v.we);
+      }
+    });
+  });
+}
+function saveContent(){
+  try{ localStorage.setItem(CONTENT_KEY, JSON.stringify(content)); }catch(e){}
+}
+
+/* ===================== BOOKINGS STORE ===================== */
+let bookings = [];
+function loadBookings(){
+  try{
+    const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+    bookings = Array.isArray(raw) ? raw.map(normalizeBooking).filter(Boolean) : [];
+  }catch(e){ bookings = []; }
+  return bookings;
+}
+function saveBookings(){
+  try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(bookings)); }catch(e){ toast('Не удалось сохранить заявку'); }
+}
+function normalizeBooking(b){
+  if(!b || typeof b !== 'object') return null;
+  const out = Object.assign({}, b);
+  if(!Array.isArray(out.items) || !out.items.length){
+    if(out.service && out.dur) out.items = [{sid:out.service, dur:out.dur}];
+    else out.items = [];
+  }
+  out.id = out.id || ('b-' + Date.now());
+  out.status = ST_LABEL[out.status] ? out.status : 'new';
+  out.guests = Math.max(1, parseInt(out.guests, 10) || 1);
+  out.total = Number(out.total) || 0;
+  out.createdAt = out.createdAt || new Date().toISOString();
+  return out;
+}
+function seedDemo(){
+  if(localStorage.getItem(SEED_KEY) === '1') return;
+  if(bookings.length){
+    try{ localStorage.setItem(SEED_KEY, '1'); }catch(e){}
+    return;
+  }
+  const demo = [
+    {id:'demo-1', name:'Анна Смирнова', phone:'+7 (900) 000-00-00', date:dayISO(1), time:'16:00', guests:2,
+     items:[{sid:'single', dur:'60'}], total:calcItem(svc('single'), durOf(svc('single'),'60'), 2, dayISO(1)),
+     comment:'', status:'new', createdAt:new Date().toISOString(), demo:true},
+    {id:'demo-2', name:'Дмитрий Орлов', phone:'+7 (900) 000-00-01', date:dayISO(2), time:'13:00', guests:9,
+     items:[{sid:'room', dur:'60-big'},{sid:'single', dur:'60'}],
+     total:calcItem(svc('room'), durOf(svc('room'),'60-big'), 9, dayISO(2)) + calcItem(svc('single'), durOf(svc('single'),'60'), 9, dayISO(2)),
+     comment:'День рождения, нужна комната для торта', status:'confirmed', createdAt:new Date().toISOString(), demo:true},
+    {id:'demo-3', name:'Мария Кузнецова', phone:'+7 (900) 000-00-02', date:dayISO(3), time:'11:30', guests:1,
+     items:[{sid:'single', dur:'day'}], total:calcItem(svc('single'), durOf(svc('single'),'day'), 1, dayISO(3)),
+     comment:'', status:'new', createdAt:new Date().toISOString(), demo:true},
+    {id:'demo-4', name:'Илья Петров', phone:'+7 (900) 000-00-03', date:dayISO(2), time:'19:00', guests:4,
+     items:[{sid:'single', dur:'120'}], total:calcItem(svc('single'), durOf(svc('single'),'120'), 4, dayISO(2)),
+     comment:'', status:'new', createdAt:new Date().toISOString(), demo:true}
+  ];
+  bookings = bookings.concat(demo.map(normalizeBooking).filter(Boolean));
+  saveBookings();
+  try{ localStorage.setItem(SEED_KEY, '1'); }catch(e){}
+}
+
+/* ===================== SLOTS ===================== */
+function slotUsed(iso, time){
+  return bookings.filter(b => b && b.date === iso && b.time === time && b.status !== 'cancelled').length;
+}
+function slotFree(iso, time){ return Math.max(0, SLOT_CAPACITY - slotUsed(iso, time)); }
+function slotPast(iso, time){
+  if(iso !== todayISO()) return false;
+  const p = String(time).split(':');
+  const d = new Date();
+  d.setHours(Number(p[0]||0), Number(p[1]||0), 0, 0);
+  return d.getTime() - Date.now() < LEAD_MIN * 60000;
+}
+function dayHasFree(iso){ return TIME_SLOTS.some(t => slotFree(iso, t) > 0 && !slotPast(iso, t)); }
+
+/* ===================== STAFF / AUTH ===================== */
+let staff = [];
+let CURRENT = null;
+let adminState = {month:new Date(), day:'', filter:'all', search:''};
+
+function defaultStaff(){
+  return [
+    {id:'s-owner', login:'vini', aliases:['вини','владелец','owner'], role:'owner', pin:SERVER_PASS,
+     name:'Владелец', email:'vini@nebo-arzamas.ru', phone:PHONE_TEXT, hwid:''},
+    {id:'s-admin', login:'Alexey', aliases:['admin','админ','администратор','алексей'], role:'admin', pin:DEFAULT_PIN,
+     name:'Алексей', email:'alexey@nebo-arzamas.ru', phone:'+7 (900) 000-00-01', hwid:''},
+    {id:'s-instr', login:'instructor', aliases:['инструктор'], role:'instructor', pin:'1357',
+     name:'Инструктор', email:'instructor@nebo-arzamas.ru', phone:'+7 (900) 000-00-02', hwid:''}
+  ];
+}
+function cleanLogin(v){ return String(v||'').trim().toLowerCase().replace(/\s+/g,'').replace(/@+$/,''); }
+function digitsOf(v){ return String(v||'').replace(/\D/g,''); }
+function validSecret(v){ return String(v||'').length >= 6; }
+
+function normalizeStaff(s){
+  if(!s || typeof s !== 'object') return null;
+  const out = Object.assign({}, s);
+  out.id = out.id || ('s-' + Date.now() + '-' + Math.floor(Math.random()*999));
+  out.login = String(out.login || '').trim() || 'staff';
+  out.aliases = Array.isArray(out.aliases) ? out.aliases.map(a => String(a).trim().toLowerCase()).filter(Boolean) : [];
+  out.role = ROLE_LABEL[out.role] ? out.role : 'instructor';
+  out.name = String(out.name || out.login);
+  out.pin = String(out.pin || '');
+  out.email = String(out.email || '');
+  out.phone = String(out.phone || '');
+  out.hwid = String(out.hwid || '');
+  return out;
+}
+function migrateStaff(){
+  const base = defaultStaff();
+  staff = (staff || []).map(normalizeStaff).filter(Boolean);
+  if(!staff.length){ staff = base; return; }
+  const owner = staff.find(s => s.role === 'owner');
+  if(!owner){
+    staff.unshift(base[0]);
+  } else {
+    owner.login = SERVER_LOGIN;
+    if(!owner.pin) owner.pin = SERVER_PASS;
+    if(!owner.email) owner.email = base[0].email;
+  }
+  if(!staff.some(s => s.login.toLowerCase() === 'alexey')){
+    staff.push(base[1]);
+  }
+  if(!staff.some(s => s.role === 'instructor')){
+    staff.push(base[2]);
+  }
+}
+function loadStaff(){
+  let raw = null;
+  try{ raw = JSON.parse(localStorage.getItem(STAFF_KEY) || 'null'); }catch(e){ raw = null; }
+  staff = Array.isArray(raw) ? raw.map(normalizeStaff).filter(Boolean) : [];
+  if(!staff.length) staff = defaultStaff();
+  migrateStaff();
+}
+function saveStaff(){
+  try{ localStorage.setItem(STAFF_KEY, JSON.stringify(staff)); }catch(e){}
+}
+function findStaffByLogin(input){
+  const q = cleanLogin(input);
+  if(!q) return null;
+  const qd = digitsOf(input);
+  return staff.find(s => {
+    const cands = [s.login].concat(s.aliases || []).concat([s.email, s.phone]);
+    for(let i=0;i<cands.length;i++){
+      const c = String(cands[i] || '');
+      if(!c) continue;
+      if(cleanLogin(c) === q) return true;
+      if(qd && qd.length >= 10 && digitsOf(c).slice(-10) === qd.slice(-10)) return true;
+    }
+    return false;
+  }) || null;
+}
+function secretMatches(s, pass){
+  if(!s) return false;
+  return String(s.pin) === String(pass);
+}
+function hwidOf(){
+  const cached = localStorage.getItem(HWID_KEY);
+  if(cached && /^HW-[0-9a-f]{8}$/.test(cached)) return cached;
+  let src = [
+    navigator.userAgent || '', navigator.language || '', screen.width + 'x' + screen.height,
+    screen.colorDepth || '', new Date().getTimezoneOffset(), navigator.hardwareConcurrency || 0
+  ].join('|');
+  try{
+    const cv = document.createElement('canvas');
+    cv.width = 60; cv.height = 20;
+    const ctx = cv.getContext('2d');
+    if(ctx){
+      ctx.fillStyle = '#123'; ctx.fillRect(0,0,60,20);
+      ctx.fillStyle = '#abc'; ctx.font = '12px sans-serif'; ctx.fillText('NEBO', 4, 15);
+      src += '|' + cv.toDataURL();
+    }
+  }catch(e){}
+  let h = 2166136261;
+  for(let i=0;i<src.length;i++){
+    h ^= src.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  const hex = (h >>> 0).toString(16).padStart(8, '0');
+  const out = 'HW-' + hex;
+  try{ localStorage.setItem(HWID_KEY, out); }catch(e){}
+  return out;
+}
+function tabAllowed(tab){
+  if(!CURRENT) return false;
+  const list = ROLE_PERMS[CURRENT.role] || [];
+  return list.indexOf(tab) >= 0;
+}
+function canEditBookings(){ return !!CURRENT && (CURRENT.role === 'owner' || CURRENT.role === 'admin'); }
+function canManageRole(actorRole, targetRole){
+  return actorRole === 'owner';
+}
+
+/* ===================== MODALS ===================== */
+let lastFocus = null;
+function openModal(id){
+  const el = document.getElementById(id);
+  if(!el) return;
+  lastFocus = document.activeElement;
+  el.classList.add('is-open');
+  el.setAttribute('aria-hidden', 'false');
+  document.body.classList.add('no-scroll');
+  const focusable = el.querySelector('button,input,select,textarea,a[href]');
+  if(focusable) setTimeout(() => { try{ focusable.focus(); }catch(e){} }, 60);
+}
+function closeModal(id){
+  const el = document.getElementById(id);
+  if(!el) return;
+  el.classList.remove('is-open');
+  el.setAttribute('aria-hidden', 'true');
+  if(!$('.overlay.is-open')) document.body.classList.remove('no-scroll');
+  if(lastFocus && lastFocus.focus){ try{ lastFocus.focus(); }catch(e){} }
+  lastFocus = null;
+}
+function anyOpenModal(){ return $('.overlay.is-open'); }
+
+/* ===================== AUTH UI ===================== */
+function openAdminLogin(){
+  const err = $('#loginErr'); if(err){ err.hidden = true; err.textContent = ''; }
+  const p = $('#loginPass'); if(p) p.value = '';
+  openModal('adminLogin');
+}
+function openAdmPanel(){
+  if(!CURRENT) return openAdminLogin();
+  closeModal('adminLogin');
+  const who = $('#admWho');
+  if(who) who.textContent = (CURRENT.name || CURRENT.login) + ' · ' + (ROLE_LABEL[CURRENT.role] || CURRENT.role);
+  applyPerms();
+  const first = ROLE_PERMS[CURRENT.role][0] || 'list';
+  setAdmTab(first);
+  openModal('adminPanel');
+}
+function applyPerms(){
+  $$('[data-adm-tab]').forEach(btn => {
+    const t = btn.dataset.admTab;
+    btn.hidden = !tabAllowed(t);
+  });
+  $$('[data-perm]').forEach(el => {
+    if(el.hasAttribute('data-adm-tab')) return;
+    el.hidden = !tabAllowed(el.dataset.perm);
+  });
+}
+function setAdmTab(tab){
+  if(!tabAllowed(tab)) return;
+  $$('[data-adm-tab]').forEach(b => b.classList.toggle('is-active', b.dataset.admTab === tab));
+  $$('.adm-pane').forEach(p => { p.hidden = p.dataset.pane !== tab; });
+  if(tab === 'cal'){ renderAdmCal(); renderAdmDay(); }
+  else if(tab === 'list'){ renderAdmList(); }
+  else if(tab === 'reports'){ renderAdmReports(); }
+  else if(tab === 'staff'){ fillRoleSelect(); renderAdmStaff(); }
+  else if(tab === 'site'){ renderSiteTab(); }
+  else if(tab === 'set'){ renderSettings(); }
+}
+
+function handleLogin(ev){
+  if(ev) ev.preventDefault();
+  const loginEl = $('#loginUser'), passEl = $('#loginPass'), errEl = $('#loginErr');
+  const login = loginEl ? loginEl.value : '';
+  const pass = passEl ? passEl.value : '';
+  const fail = (m) => { if(errEl){ errEl.hidden = false; errEl.textContent = m; } };
+  if(!String(login).trim()){ return fail('Введите логин, почту или телефон.'); }
+  if(!pass){ return fail('Введите пароль.'); }
+  const st = findStaffByLogin(login);
+  if(!st || !secretMatches(st, pass)){ return fail('Неверный логин или пароль.'); }
+
+  const my = hwidOf();
+  if(st.role !== 'owner'){
+    if(st.hwid && st.hwid !== my){
+      return fail('Аккаунт привязан к другому устройству. Сбросить привязку может владелец в разделе «Доступы».');
+    }
+    if(!st.hwid){
+      st.hwid = my;
+      saveStaff();
+      toast('Устройство привязано к аккаунту');
+    }
+  } else if(!st.hwid){
+    st.hwid = my;
+    saveStaff();
+  }
+
+  CURRENT = st;
+  if(errEl){ errEl.hidden = true; errEl.textContent = ''; }
+  if(loginEl) loginEl.value = '';
+  if(passEl) passEl.value = '';
+  openAdmPanel();
+}
+function logout(){
+  CURRENT = null;
+  closeModal('adminPanel');
+  openAdminLogin();
+}
+
+/* ===================== RESET PASSWORD ===================== */
+let resetTarget = null;
+function openReset(){
+  resetTarget = null;
+  showRstStep(1);
+  const c = $('#rstContact'); if(c) c.value = '';
+  openModal('resetModal');
+}
+function showRstStep(n){
+  $$('.rst-step').forEach(s => s.classList.toggle('is-on', Number(s.dataset.rst) === n));
+  ['rstMsg1','rstMsg2','rstMsg3'].forEach(id => { const e = document.getElementById(id); if(e){ e.hidden = true; e.textContent = ''; } });
+}
+function rstFail(id, msg){
+  const e = document.getElementById(id);
+  if(e){ e.hidden = false; e.textContent = msg; }
+}
+function rstGenCode(){ return String(Math.floor(100000 + Math.random()*900000)); }
+function rstSend(){
+  const raw = ($('#rstContact') || {}).value || '';
+  if(!String(raw).trim()) return rstFail('rstMsg1', 'Укажите телефон или почту.');
+  const st = findStaffByLogin(raw);
+  if(!st) return rstFail('rstMsg1', 'Аккаунт с такими данными не найден.');
+  resetTarget = st;
+  const code = rstGenCode();
+  try{
+    localStorage.setItem(RESET_KEY, JSON.stringify({id:st.id, code:code, exp:Date.now() + 10*60000}));
+  }catch(e){}
+  const demo = $('#rstDemo');
+  if(demo){
+    demo.hidden = false;
+    demo.innerHTML = 'Демо-режим: код <b>' + code + '</b> (в рабочем режиме отправим в СМС/на почту)';
+  }
+  const c = $('#rstCode'); if(c) c.value = '';
+  showRstStep(2);
+}
+function rstVerify(){
+  const codeEl = $('#rstCode');
+  const code = String((codeEl && codeEl.value) || '').replace(/\D/g,'');
+  if(code.length !== 6) return rstFail('rstMsg2', 'Введите 6 цифр из сообщения.');
+  let saved = null;
+  try{ saved = JSON.parse(localStorage.getItem(RESET_KEY) || 'null'); }catch(e){ saved = null; }
+  if(!saved || saved.code !== code) return rstFail('rstMsg2', 'Неверный код.');
+  if(Date.now() > saved.exp) return rstFail('rstMsg2', 'Код устарел. Запросите новый.');
+  if(!resetTarget || resetTarget.id !== saved.id) return rstFail('rstMsg2', 'Начните сброс заново.');
+  showRstStep(3);
+}
+function rstSave(){
+  const p1 = ($('#rstPass1') || {}).value || '';
+  const p2 = ($('#rstPass2') || {}).value || '';
+  if(!validSecret(p1)) return rstFail('rstMsg3', 'Пароль — не меньше 6 символов.');
+  if(p1 !== p2) return rstFail('rstMsg3', 'Пароли не совпадают.');
+  if(!resetTarget) return rstFail('rstMsg3', 'Начните сброс заново.');
+  resetTarget.pin = p1;
+  saveStaff();
+  try{ localStorage.removeItem(RESET_KEY); }catch(e){}
+  resetTarget = null;
+  closeModal('resetModal');
+  toast('Пароль обновлён. Войдите с новым паролем.');
+  openAdminLogin();
+}
+
+/* ===================== BOOKING STATE ===================== */
+let bk = {step:1, items:[], date:'', time:'', guests:2, month:new Date(), done:false};
+function resetBooking(){
+  bk = {step:1, items:[], date:'', time:'', guests:2, month:new Date(), done:false};
+  bk.month.setDate(1);
+}
+function maxMinGuests(){
+  let m = 1;
+  bk.items.forEach(it => { m = Math.max(m, minGuestsFor(it.sid)); });
+  return m;
+}
+function ensureGuests(){
+  const m = maxMinGuests();
+  if(bk.guests < m) bk.guests = m;
+}
+function guestsLabel(g){ return g >= 9 ? '9+ гостей' : (g + ' ' + (g === 1 ? 'гость' : (g >= 2 && g <= 4 ? 'гостя' : 'гостей'))); }
+
+function renderTariffPicker(){
+  const box = $('#tariffPicker');
+  if(!box) return;
+  box.innerHTML = BOOKABLE.map(s => {
+    const ph = SVC_PHOTO[s.id] || 'arena';
+    const durs = s.durs.map(d => {
+      const we = d.we !== d.wd ? (' / ' + money(d.we) + ' ₽') : '';
+      return '<button class="dur" type="button" data-dur="' + s.id + '|' + d.id + '" aria-pressed="false">' +
+        esc(d.label) + '<small>' + money(d.wd) + ' ₽' + we + '</small></button>';
+    }).join('');
+    return '<div class="tar" data-tar="' + s.id + '">' +
+      '<div class="tar-ph"><img data-ph="' + ph + ':300" alt="' + esc(s.title) + '" loading="lazy" decoding="async"></div>' +
+      '<div class="tar-b"><h4>' + esc(s.title) + '</h4><p>' + esc(s.sub || '') + '</p>' +
+      '<div class="tar-durs">' + durs + '</div></div></div>';
+  }).join('');
+  hydratePhotos(box);
+  syncPicker();
+}
+function syncPicker(){
+  $$('#tariffPicker [data-dur]').forEach(btn => {
+    const p = String(btn.dataset.dur || '').split('|');
+    const on = bk.items.some(it => it.sid === p[0] && it.dur === p[1]);
+    btn.classList.toggle('is-on', on);
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  $$('#tariffPicker .tar').forEach(card => {
+    const sid = card.dataset.tar;
+    card.classList.toggle('is-on', bk.items.some(it => it.sid === sid));
+  });
+}
+function toggleDur(sid, dur){
+  const s = svc(sid), d = durOf(s, dur);
+  if(!s || !d) return;
+  if(s.bookable === false){ toast('Эта услуга оформляется на ресепшене'); return; }
+  const i = bk.items.findIndex(it => it.sid === sid && it.dur === dur);
+  if(i >= 0){
+    bk.items.splice(i, 1);
+  } else {
+    for(let k = bk.items.length - 1; k >= 0; k--){
+      if(bk.items[k].sid === sid && bk.items[k].dur !== dur && !durOf(s, bk.items[k].dur)) bk.items.splice(k, 1);
+    }
+    const same = bk.items.findIndex(it => it.sid === sid);
+    if(same >= 0) bk.items.splice(same, 1, {sid:sid, dur:dur});
+    else bk.items.push({sid:sid, dur:dur});
+  }
+  ensureGuests();
+  renderItems();
+  syncPicker();
+  fillGuests();
+  updateSummary();
+  updateActions();
+}
+function removeItem(idx){
+  if(!(idx >= 0 && idx < bk.items.length)) return;
+  bk.items.splice(idx, 1);
+  ensureGuests();
+  renderItems();
+  syncPicker();
+  fillGuests();
+  updateSummary();
+  updateActions();
+}
+function itemPrice(it, iso){
+  const s = svc(it.sid), d = durOf(s, it.dur);
+  return calcItem(s, d, bk.guests, iso || bk.date || todayISO());
+}
+function itemsTotal(){
+  const iso = bk.date || todayISO();
+  return bk.items.reduce((sum, it) => sum + itemPrice(it, iso), 0);
+}
+function renderItems(){
+  const box = $('#bkItems');
+  if(!box) return;
+  if(!bk.items.length){
+    box.innerHTML = '<div class="bk-hint">Пока ничего не выбрано — нажмите на длительность услуги выше.</div>';
+    return;
+  }
+  const iso = bk.date || todayISO();
+  box.innerHTML = bk.items.map((it, i) => {
+    const s = svc(it.sid), d = durOf(s, it.dur);
+    if(!s || !d) return '';
+    return '<div class="bk-item"><div><b>' + esc(s.title) + '</b><span>' + esc(d.label) +
+      (isWeekend(iso) ? ' · выходной' : ' · будни') + '</span></div>' +
+      '<span class="bk-item-p">' + money(itemPrice(it, iso)) + ' ₽</span>' +
+      '<button type="button" data-bk-rm="' + i + '" aria-label="Убрать услугу"><i class="fa-solid fa-xmark"></i></button></div>';
+  }).join('');
+  if(bk.items.length){
+    box.innerHTML += '<div class="bk-total-row"><span>Итого за услуги</span><b>' + money(itemsTotal()) + ' ₽</b></div>';
+  }
+}
+function applyPreset(p){
+  const v = PRESETS[p];
+  if(!v) return;
+  const s = svc(v[0]);
+  if(!s || s.bookable === false) return;
+  bk.items = [{sid:v[0], dur:v[1]}];
+}
+function fillGuests(){
+  const box = $('#bkGuests');
+  if(!box) return;
+  let html = '';
+  for(let i=1;i<=8;i++){
+    html += '<button class="g-btn' + (bk.guests === i ? ' is-on' : '') + '" type="button" data-g="' + i + '">' + i + '</button>';
+  }
+  html += '<button class="g-btn' + (bk.guests >= 9 ? ' is-on' : '') + '" type="button" data-g="9">9+ гостей</button>';
+  box.innerHTML = html;
+}
+function setGuests(n){
+  n = Math.max(1, parseInt(n, 10) || 1);
+  const m = maxMinGuests();
+  if(n < m){ toast('Для выбранной услуги минимум ' + m + ' гостей'); n = m; }
+  bk.guests = n;
+  fillGuests();
+  renderItems();
+  updateSummary();
+  updateActions();
+}
+function renderCal(){
+  const grid = $('#bkCalGrid'), title = $('#bkCalTitle');
+  if(!grid) return;
+  const cur = new Date(bk.month.getFullYear(), bk.month.getMonth(), 1);
+  if(title) title.textContent = monthTitle(cur);
+  const firstDow = (cur.getDay() + 6) % 7;
+  const days = new Date(cur.getFullYear(), cur.getMonth()+1, 0).getDate();
+  const today = todayISO();
+  const horizon = dayISO(BOOK_HORIZON);
+  let html = '';
+  ['Пн','Вт','Ср','Чт','Пт','Сб','Вс'].forEach(d => { html += '<div class="cal-dow">' + d + '</div>'; });
+  for(let i=0;i<firstDow;i++) html += '<button class="cal-day is-empty" type="button" tabindex="-1" disabled></button>';
+  for(let d=1;d<=days;d++){
+    const iso = isoOf(new Date(cur.getFullYear(), cur.getMonth(), d));
+    const disabled = iso < today || iso > horizon;
+    const full = disabled ? false : !dayHasFree(iso);
+    const cls = 'cal-day' + (iso === today ? ' is-today' : '') + (bk.date === iso ? ' is-sel' : '') + (full ? ' is-full' : '');
+    html += '<button class="' + cls + '" type="button" data-bk-date="' + iso + '"' + (disabled || full ? ' disabled' : '') + '>' + d + '</button>';
+  }
+  grid.innerHTML = html;
+}
+function renderSlots(){
+  const box = $('#bkSlots');
+  if(!box) return;
+  if(!bk.date){
+    box.innerHTML = '<div class="bk-hint">Сначала выберите дату.</div>';
+    return;
+  }
+  let anyFree = false;
+  const html = TIME_SLOTS.map(t => {
+    const free = slotFree(bk.date, t);
+    const past = slotPast(bk.date, t);
+    const off = free <= 0 || past;
+    if(!off) anyFree = true;
+    return '<button class="slot' + (bk.time === t ? ' is-on' : '') + '" type="button" data-bk-time="' + t + '"' + (off ? ' disabled' : '') + '>' +
+      t + '<small>' + (off ? (past ? 'прошло' : 'занято') : (free <= 1 ? 'мало мест' : 'свободно')) + '</small></button>';
+  }).join('');
+  box.innerHTML = '<div class="slots">' + html + '</div>' +
+    (anyFree ? '' : '<div class="bk-hint" style="margin-top:10px">На сегодня свободного времени больше нет. Выберите другую дату.</div>');
+}
+function selectDate(iso){
+  if(!iso) return;
+  bk.date = iso;
+  bk.time = '';
+  renderCal();
+  renderSlots();
+  updateSummary();
+  updateActions();
+}
+function selectTime(t){
+  if(!t) return;
+  if(slotFree(bk.date, t) <= 0 || slotPast(bk.date, t)){ toast('Это время уже занято'); return; }
+  bk.time = t;
+  renderSlots();
+  updateSummary();
+  updateActions();
+}
+function setStep(n){
+  bk.step = n;
+  $$('.bk-pane').forEach(p => { p.hidden = Number(p.dataset.bkStep) !== n; });
+  $$('[data-step-dot]').forEach(d => {
+    const k = Number(d.dataset.stepDot);
+    d.classList.toggle('is-active', k === n);
+    d.classList.toggle('is-done', k < n);
+  });
+  updateActions();
+  const body = $('#bkBody');
+  if(body) body.scrollTop = 0;
+}
+function canAdvance(){
+  if(bk.step === 1) return bk.items.length > 0;
+  if(bk.step === 2) return !!(bk.date && bk.time);
+  return true;
+}
+function updateActions(){
+  const back = $('#bkBack'), next = $('#bkNext'), sub = $('#bkSubmit');
+  if(back) back.hidden = bk.step === 1;
+  if(next){ next.hidden = bk.step === 3; next.disabled = !canAdvance(); }
+  if(sub) sub.hidden = bk.step !== 3;
+}
+function goNext(){
+  if(bk.step === 1 && !bk.items.length){ toast('Выберите хотя бы одну услугу'); return; }
+  if(bk.step === 2){
+    if(!bk.date){ toast('Выберите дату'); return; }
+    if(!bk.time){ toast('Выберите время'); return; }
+  }
+  if(bk.step < 3) setStep(bk.step + 1);
+}
+function goBack(){ if(bk.step > 1) setStep(bk.step - 1); }
+function updateSummary(){
+  const box = $('#bkSummary');
+  if(!box) return;
+  const parts = [];
+  parts.push('<span>Услуг: <b>' + bk.items.length + '</b></span>');
+  if(bk.date) parts.push('<span>Дата: <b>' + esc(humanDate(bk.date)) + '</b></span>');
+  if(bk.time) parts.push('<span>Время: <b>' + esc(bk.time) + '</b></span>');
+  parts.push('<span>Гостей: <b>' + esc(guestsLabel(bk.guests)) + '</b></span>');
+  parts.push('<span class="bk-total">Итого: <b>' + money(itemsTotal()) + ' ₽</b></span>');
+  box.innerHTML = parts.join('');
+}
+function openBooking(preset, sid, dur){
+  resetBooking();
+  if(sid && dur) {
+    const s = svc(sid);
+    if(s && s.bookable !== false) bk.items = [{sid:sid, dur:dur}];
+  } else if(preset){
+    applyPreset(preset);
+  }
+  ensureGuests();
+  renderTariffPicker();
+  syncPicker();
+  renderItems();
+  fillGuests();
+  renderCal();
+  renderSlots();
+  setStep(1);
+  updateSummary();
+  updateActions();
+  const err = $('#bkErr'); if(err){ err.hidden = true; err.textContent = ''; }
+  openModal('bookingModal');
+}
+
+/* ===================== PHONE ===================== */
+function formatRuPhone(v){
+  let d = digitsOf(v);
+  if(!d) return '';
+  if(d[0] === '8') d = '7' + d.slice(1);
+  if(d[0] !== '7') d = '7' + d;
+  d = d.slice(0, 11);
+  let out = '+7';
+  if(d.length > 1) out += ' (' + d.slice(1, 4);
+  if(d.length >= 4) out += ') ' + d.slice(4, 7);
+  if(d.length >= 8) out += '-' + d.slice(7, 9);
+  if(d.length >= 10) out += '-' + d.slice(9, 11);
+  return out;
+}
+function phoneIsFull(v){ return digitsOf(v).length === 11; }
+function handlePhoneBlur(el){
+  if(!el) return;
+  const d = digitsOf(el.value);
+  if(d.length <= 1){ el.value = ''; return; }
+  el.value = formatRuPhone(el.value);
+}
+function findPhoneBooking(phone){
+  const d = digitsOf(phone).slice(-10);
+  const today = todayISO();
+  return bookings.find(b => {
+    if(!b || b.demo || b.status === 'cancelled') return false;
+    if(b.date && b.date < today) return false;
+    return digitsOf(b.phone).slice(-10) === d;
+  }) || null;
+}
+
+/* ===================== SUBMIT BOOKING ===================== */
+function failBooking(msg){
+  const err = $('#bkErr');
+  if(err){ err.hidden = false; err.textContent = msg; }
+  toast(msg);
+}
+function submitBooking(){
+  const nameEl = $('#bkName'), phoneEl = $('#bkPhone'), agreeEl = $('#bkAgree'), comEl = $('#bkComment');
+  const err = $('#bkErr'); if(err){ err.hidden = true; err.textContent = ''; }
+
+  const rawName = String((nameEl && nameEl.value) || '').trim();
+  if(nameHasDigits(rawName)){
+    return failBooking('В имени не должно быть цифр — только буквы, максимум 9 букв.');
+  }
+  const name = rawName.replace(/\s+/g, '');
+  if(name.length > NAME_MAX) return failBooking('Имя — не больше 9 букв.');
+  if(name.length < 2) return failBooking('Укажите имя: только буквы, от 2 до 9 букв.');
+  if(!NAME_RE.test(name)) return failBooking('Имя может содержать только буквы.');
+  if(nameEl) nameEl.value = name;
+
+  const phone = phoneEl ? phoneEl.value : '';
+  if(!phoneIsFull(phone)) return failBooking('Укажите телефон полностью: +7 (900) 123-45-67.');
+  if(phoneEl) phoneEl.value = formatRuPhone(phone);
+
+  if(agreeEl && !agreeEl.checked) return failBooking('Подтвердите согласие на обработку персональных данных.');
+  if(!bk.items.length){ setStep(1); return failBooking('Выберите хотя бы одну услугу.'); }
+  if(!bk.date || !bk.time){ setStep(2); return failBooking('Выберите дату и время.'); }
+  if(slotFree(bk.date, bk.time) <= 0) return failBooking('Это время уже занято. Выберите другое.');
+  if(slotPast(bk.date, bk.time)) return failBooking('Это время уже прошло. Выберите другое.');
+
+  const dup = findPhoneBooking(phone);
+  if(dup) return failBooking('На этот номер уже есть заявка. Один номер — одна заявка.');
+
+  const items = bk.items.slice();
+  const total = itemsTotal();
+  const b = {
+    id: 'b-' + Date.now(),
+    name: name,
+    phone: formatRuPhone(phone),
+    date: bk.date,
+    time: bk.time,
+    guests: bk.guests,
+    items: items,
+    service: items[0] ? items[0].sid : '',
+    dur: items[0] ? items[0].dur : '',
+    total: total,
+    comment: String((comEl && comEl.value) || '').trim().slice(0, 400),
+    status: 'new',
+    createdAt: new Date().toISOString()
+  };
+
+  bookings.push(normalizeBooking(b));
+  saveBookings();
+  sendToTelegram(b);
+  closeModal('bookingModal');
+  showDone(b);
+
+  if(nameEl) nameEl.value = '';
+  if(phoneEl) phoneEl.value = '';
+  if(comEl) comEl.value = '';
+  if(agreeEl) agreeEl.checked = false;
+
+  resetBooking();
+  renderTariffPicker();
+  syncPicker();
+  renderItems();
+  fillGuests();
+  renderCal();
+  renderSlots();
+  setStep(1);
+  updateSummary();
+  updateActions();
+  if(CURRENT) renderAdmCal();
+}
+
+function itemsText(b){
+  if(!b) return '';
+  const arr = Array.isArray(b.items) ? b.items : [];
+  return arr.map(it => {
+    const s = svc(it.sid), d = durOf(s, it.dur);
+    if(!s || !d) return '';
+    return s.title + ' — ' + d.label;
+  }).filter(Boolean).join('; ');
+}
+
+function showDone(b){
+  const info = $('#doneInfo');
+  if(info){
+    info.innerHTML =
+      '<div class="done-row"><span>Номер заявки</span><b>' + esc(b.id) + '</b></div>' +
+      '<div class="done-row"><span>Дата и время</span><b>' + esc(humanDate(b.date)) + ', ' + esc(b.time) + '</b></div>' +
+      '<div class="done-row"><span>Гостей</span><b>' + esc(guestsLabel(b.guests)) + '</b></div>' +
+      '<div class="done-row"><span>Услуги</span><b>' + esc(itemsText(b)) + '</b></div>' +
+      '<div class="done-row"><span>Стоимость</span><b>' + money(b.total) + ' ₽</b></div>' +
+      '<div class="done-row"><span>Телефон</span><b>' + esc(b.phone) + '</b></div>';
+  }
+  openModal('bookingDone');
+  restartRoute();
+}
+function restartRoute(){
+  const anim = $('#routeAnim');
+  if(anim && anim.beginElement){ try{ anim.beginElement(); }catch(e){} }
+  const steps = $$('.route-steps [data-route-step]');
+  steps.forEach(s => s.classList.remove('is-on'));
+  if(reduced()){ steps.forEach(s => s.classList.add('is-on')); return; }
+  [0,1,2].forEach(i => {
+    setTimeout(() => { const el = $('.route-steps [data-route-step="' + i + '"]'); if(el) el.classList.add('is-on'); }, 400 + i * 1400);
+  });
+}
+function sendToTelegram(b){
+  // Заглушка: включите TELEGRAM_CONFIG.enabled и укажите токен/чат, чтобы отправлять заявки в Telegram.
+  if(!TELEGRAM_CONFIG.enabled || !TELEGRAM_CONFIG.botToken || !TELEGRAM_CONFIG.chatId) return false;
+  const text = 'Заявка ' + b.id + '\n' + b.name + ' · ' + b.phone + '\n' + b.date + ' ' + b.time + '\n' + itemsText(b);
+  fetch('https://api.telegram.org/bot' + TELEGRAM_CONFIG.botToken + '/sendMessage', {
+    method:'POST', headers:{'Content-Type':'application/json'},
+    body: JSON.stringify({chat_id:TELEGRAM_CONFIG.chatId, text:text})
+  }).catch(() => {});
+  return true;
+}
+
+/* ===================== BOARD / PRICES RENDER ===================== */
+function priceCard(s){
+  const ph = SVC_PHOTO[s.id] || 'arena';
+  const rows = s.durs.map(d => {
+    const we = d.we !== d.wd ? ' <i>/ ' + money(d.we) + ' ₽</i>' : '';
+    return '<li><span>' + esc(d.label) + '</span><b>' + money(d.wd) + ' ₽' + we + '</b></li>';
+  }).join('');
+  return '<article class="pc">' +
+    '<div class="pc-ph"><img data-ph="' + ph + ':700" alt="' + esc(s.title) + '" loading="lazy" decoding="async">' +
+    '<span class="pc-ico"><i class="fa-solid ' + esc(s.ico || 'fa-star') + '"></i></span></div>' +
+    '<div class="pc-b"><h3>' + esc(s.title) + '</h3><p class="pc-sub">' + esc(s.sub || '') + '</p>' +
+    '<ul class="pc-list">' + rows + '</ul>' +
+    (s.note ? '<div class="pc-note">' + esc(s.note) + '</div>' : '') +
+    '<div class="pc-foot"><button class="btn btn-sm" type="button" data-open-booking' +
+    (s.bookable === false ? '' : ' data-bk-sid="' + s.id + '" data-bk-dur="' + (s.durs[0] ? s.durs[0].id : '') + '"') + '>' +
+    (s.bookable === false ? 'Записаться' : 'Забронировать') + '</button></div>' +
+    '</div></article>';
+}
+function extraCard(e){
+  const ph = SVC_PHOTO[e.id] || 'arena';
+  const rows = e.durs.map(d => '<li><span>' + esc(d.label) + '</span><b>' + money(d.wd) + ' ₽</b></li>').join('');
+  return '<article class="pc">' +
+    '<div class="pc-ph"><img data-ph="' + ph + ':700" alt="' + esc(e.title) + '" loading="lazy" decoding="async">' +
+    '<span class="pc-ico"><i class="fa-solid ' + esc(e.ico || 'fa-star') + '"></i></span></div>' +
+    '<div class="pc-b"><h3>' + esc(e.title) + '</h3><p class="pc-sub">' + esc(e.sub || '') + '</p>' +
+    '<ul class="pc-list">' + rows + '</ul>' +
+    (e.note ? '<div class="pc-note">' + esc(e.note) + '</div>' : '') +
+    '</div></article>';
+}
+function customCard(c){
+  return '<article class="pc">' +
+    '<div class="pc-ph"><img data-ph="arena:700" alt="' + esc(c.title) + '" loading="lazy" decoding="async">' +
+    '<span class="pc-ico"><i class="fa-solid fa-tag"></i></span></div>' +
+    '<div class="pc-b"><h3>' + esc(c.title) + '</h3><p class="pc-sub">Дополнительная услуга</p>' +
+    '<ul class="pc-list"><li><span>Цена</span><b>' + money(c.price) + ' ₽</b></li></ul>' +
+    (c.note ? '<div class="pc-note">' + esc(c.note) + '</div>' : '') +
+    '</div></article>';
+}
+function renderBoard(){
+  const pb = $('#priceBoard');
+  if(pb){
+    pb.innerHTML = SERVICES.map(priceCard).join('');
+    hydratePhotos(pb);
+  }
+  const eb = $('#extraBoard');
+  if(eb){
+    const custom = (content && Array.isArray(content.customPrices) ? content.customPrices : []).map(customCard);
+    eb.innerHTML = EXTRAS.map(extraCard).join('') + custom.join('');
+    hydratePhotos(eb);
+  }
+}
+
+/* ===================== REVIEWS ===================== */
+const REVIEWS = [
+  {name:'Андрей', date:'гулял в будни', text:'На батутах попрыгать, отдохнуть просто класс!!!! Мы ходили в будни, нам очень понравилось!!!!', stars:5},
+  {name:'Ольга', date:'день рождения дочки', text:'Отмечали день рождения дочки: комната, торт, ведущий. Дети в восторге, родители отдохнули.', stars:5},
+  {name:'Сергей', date:'тренировки', text:'Ходим на тренировки с инструктором. Техника растёт, ребёнок ждёт каждое занятие.', stars:5}
+];
+function renderReviews(){
+  const box = $('#reviewsGrid');
+  if(!box) return;
+  box.innerHTML = REVIEWS.map(r => {
+    const stars = '★★★★★'.slice(0, r.stars) + '☆☆☆☆☆'.slice(0, 5 - r.stars);
+    return '<article class="rev"><div class="rev-stars">' + stars + '</div><p>' + esc(r.text) + '</p>' +
+      '<div class="rev-who"><span class="rev-ava">' + esc(r.name.charAt(0)) + '</span><div><b>' + esc(r.name) + '</b><i>' + esc(r.date) + '</i></div></div></article>';
+  }).join('');
+}
+
+/* ===================== APPLY CONTENT ===================== */
+function applyContent(){
+  $$('[data-sec]').forEach(el => {
+    const k = el.dataset.sec;
+    const on = !content || !content.sections || content.sections[k] !== false;
+    el.hidden = !on;
+  });
+  $$('.nav a[data-nav], .ftr-links a[data-nav]').forEach(a => {
+    const k = a.dataset.nav;
+    if(k === 'services') return;
+    const on = !content || !content.sections || content.sections[k] !== false;
+    a.hidden = !on;
+  });
+  renderBoard();
+  renderReviews();
+}
+
+/* ===================== PAGES ===================== */
+function showPage(name, opts){
+  opts = opts || {};
+  const target = name === 'services' ? 'services' : 'home';
+  $$('main[data-page]').forEach(m => { m.hidden = m.dataset.page !== target; });
+  const navU = $('#navUslugi');
+  if(navU) navU.classList.toggle('is-active', target === 'services');
+  if(!opts.silent){
+    try{ history.replaceState(null, '', target === 'services' ? '#uslugi' : '#top'); }catch(e){}
+  }
+  if(opts.scroll !== false){
+    window.scrollTo({top:0, behavior: (opts.smooth === false || reduced()) ? 'auto' : 'smooth'});
+  }
+  if(target === 'services') renderBoard();
+  closeNav();
+}
+
+/* ===================== ADMIN: CALENDAR ===================== */
+function renderAdmCal(){
+  const grid = $('#admCalGrid'), title = $('#admCalTitle');
+  if(!grid) return;
+  const cur = new Date(adminState.month.getFullYear(), adminState.month.getMonth(), 1);
+  adminState.month = cur;
+  if(title) title.textContent = monthTitle(cur);
+  const firstDow = (cur.getDay() + 6) % 7;
+  const days = new Date(cur.getFullYear(), cur.getMonth()+1, 0).getDate();
+  const today = todayISO();
+  const counts = {};
+  bookings.forEach(b => {
+    if(!b || b.status === 'cancelled') return;
+    counts[b.date] = (counts[b.date] || 0) + 1;
+  });
+  let html = '';
+  ['Пн','Вт','Ср','Чт','Пт','Сб','Вс'].forEach(d => { html += '<div class="cal-dow">' + d + '</div>'; });
+  for(let i=0;i<firstDow;i++) html += '<div class="acd is-empty"></div>';
+  for(let d=1;d<=days;d++){
+    const iso = isoOf(new Date(cur.getFullYear(), cur.getMonth(), d));
+    const c = counts[iso] || 0;
+    const cls = 'acd' + (iso === today ? ' is-today' : '') + (adminState.day === iso ? ' is-sel' : '') + (c ? ' has-bk' : '');
+    html += '<button class="' + cls + '" type="button" data-adm-day="' + iso + '">' + d + (c ? '<small>' + c + '</small>' : '') + '</button>';
+  }
+  grid.innerHTML = html;
+}
+function renderAdmDay(){
+  const title = $('#admDayTitle'), status = $('#admDayStatus'), slotsBox = $('#admDaySlots'), list = $('#admDayList');
+  if(!list) return;
+  const iso = adminState.day || todayISO();
+  if(title) title.textContent = humanDate(iso) + ', ' + iso.slice(0,4);
+  const dayB = bookings.filter(b => b && b.date === iso);
+  if(status) status.textContent = dayB.length ? (dayB.length + ' заявок') : 'Заявок нет';
+  if(slotsBox){
+    slotsBox.innerHTML = '<div class="bk-label"><i class="fa-regular fa-clock"></i> Слоты дня</div><div class="slots">' +
+      TIME_SLOTS.map(t => {
+        const used = slotUsed(iso, t);
+        return '<span class="slot' + (used ? ' is-on' : '') + '">' + t + '<small>' + used + ' / ' + SLOT_CAPACITY + '</small></span>';
+      }).join('') + '</div>';
+  }
+  const list_html = dayB.sort((a,b) => String(a.time).localeCompare(String(b.time))).map(b => {
+    return admRowHtml(b);
+  }).join('');
+  list.innerHTML = list_html || '<div class="adm-empty">На этот день заявок нет.</div>';
+}
+function admRowHtml(b){
+  const acts = canEditBookings() ? (
+    '<div class="adm-acts">' +
+    (b.status !== 'confirmed' ? '<button class="btn btn-sm" type="button" data-adm-act="confirm|' + esc(b.id) + '">Подтвердить</button>' : '') +
+    (b.status !== 'cancelled' ? '<button class="btn btn-sm btn-ghost" type="button" data-adm-act="cancel|' + esc(b.id) + '">Отменить</button>' : '') +
+    '<button class="btn btn-sm btn-ghost" type="button" data-adm-act="del|' + esc(b.id) + '">Удалить</button>' +
+    '</div>') : '';
+  return '<div class="adm-list-row">' +
+    '<div class="lr-top"><b>' + esc(b.time) + ' · ' + esc(b.name) + '</b>' +
+    '<span class="chip chip-' + esc(b.status) + '">' + esc(ST_LABEL[b.status] || b.status) + '</span>' +
+    '<span style="margin-left:auto;font-family:var(--f1);font-size:14px">' + money(b.total) + ' ₽</span></div>' +
+    '<div class="lr-meta">' +
+    '<span><i class="fa-solid fa-phone"></i> ' + esc(b.phone) + '</span>' +
+    '<span><i class="fa-solid fa-list-check"></i> ' + esc(itemsText(b)) + '</span>' +
+    '<span><i class="fa-solid fa-users"></i> ' + esc(guestsLabel(b.guests)) + '</span>' +
+    (b.comment ? '<span><i class="fa-regular fa-comment"></i> ' + esc(b.comment) + '</span>' : '') +
+    '</div>' + acts + '</div>';
+}
+
+/* ===================== ADMIN: LIST ===================== */
+function filteredBookings(){
+  const q = String(adminState.search || '').trim().toLowerCase();
+  const f = adminState.filter || 'all';
+  const today = todayISO();
+  return bookings.filter(b => {
+    if(!b) return false;
+    if(f === 'new' && b.status !== 'new') return false;
+    if(f === 'confirmed' && b.status !== 'confirmed') return false;
+    if(f === 'cancelled' && b.status !== 'cancelled') return false;
+    if(f === 'today' && b.date !== today) return false;
+    if(f === 'upcoming' && (b.date < today || b.status === 'cancelled')) return false;
+    if(q){
+      const hay = [b.id, b.name, b.phone, itemsText(b), b.date, b.comment].join(' ').toLowerCase();
+      if(hay.indexOf(q) < 0) return false;
+    }
+    return true;
+  }).sort((a,b) => (b.date + b.time).localeCompare(a.date + a.time));
+}
+function renderAdmList(){
+  const tb = $('#admTableBody'), empty = $('#admEmpty');
+  if(!tb) return;
+  const list = filteredBookings();
+  if(!list.length){
+    tb.innerHTML = '';
+    if(empty) empty.hidden = false;
+    return;
+  }
+  if(empty) empty.hidden = true;
+  tb.innerHTML = list.map(b => {
+    const acts = canEditBookings() ? (
+      (b.status !== 'confirmed' ? '<button class="btn btn-sm" type="button" data-adm-act="confirm|' + esc(b.id) + '">✓</button> ' : '') +
+      (b.status !== 'cancelled' ? '<button class="btn btn-sm btn-ghost" type="button" data-adm-act="cancel|' + esc(b.id) + '">✕</button> ' : '') +
+      '<button class="btn btn-sm btn-ghost" type="button" data-adm-act="del|' + esc(b.id) + '">🗑</button>'
+    ) : '<span style="color:var(--muted)">—</span>';
+    return '<tr>' +
+      '<td><b>' + esc(b.date) + '</b><small>' + esc(b.time) + '</small></td>' +
+      '<td><b>' + esc(b.name) + '</b><small>' + esc(b.phone) + '</small></td>' +
+      '<td>' + esc(itemsText(b)) + '</td>' +
+      '<td>' + esc(guestsLabel(b.guests)) + '</td>' +
+      '<td><b>' + money(b.total) + ' ₽</b></td>' +
+      '<td><span class="chip chip-' + esc(b.status) + '">' + esc(ST_LABEL[b.status] || b.status) + '</span></td>' +
+      '<td>' + acts + '</td></tr>';
+  }).join('');
+}
+function admAct(act, id){
+  if(!canEditBookings()) return;
+  const i = bookings.findIndex(b => b && b.id === id);
+  if(i < 0) return;
+  if(act === 'del'){
+    if(!confirm('Удалить заявку ' + id + '?')) return;
+    bookings.splice(i, 1);
+    toast('Заявка удалена');
+  } else if(act === 'confirm'){
+    bookings[i].status = 'confirmed';
+    toast('Заявка подтверждена');
+  } else if(act === 'cancel'){
+    bookings[i].status = 'cancelled';
+    toast('Заявка отменена');
+  }
+  saveBookings();
+  renderAdmCal();
+  renderAdmDay();
+  renderAdmList();
+  if(tabAllowed('reports')) renderAdmReports();
+}
+
+/* ===================== ADMIN: REPORTS ===================== */
+function renderAdmReports(){
+  const box = $('#admReports');
+  if(!box) return;
+  const today = todayISO();
+  const confirmed = bookings.filter(b => b && b.status === 'confirmed');
+  const revenue = confirmed.reduce((s,b) => s + (Number(b.total)||0), 0);
+  const avg = confirmed.length ? Math.round(revenue / confirmed.length) : 0;
+  const active = bookings.filter(b => b && b.status !== 'cancelled' && b.date >= today);
+  const guests = active.reduce((s,b) => s + (Number(b.guests)||0), 0);
+
+  const days = [];
+  for(let i=6;i>=0;i--) days.push(dayISO(-i));
+  const sums = days.map(d => confirmed.filter(b => b.date === d).reduce((s,b) => s + (Number(b.total)||0), 0));
+  const max = Math.max.apply(null, sums.concat([1]));
+
+  const pop = {};
+  bookings.forEach(b => {
+    if(!b || b.status === 'cancelled') return;
+    (b.items || []).forEach(it => { pop[it.sid] = (pop[it.sid] || 0) + 1; });
+  });
+  const tops = Object.keys(pop).map(k => ({id:k, n:pop[k]})).sort((a,b) => b.n - a.n).slice(0, 6);
+
+  box.innerHTML =
+    '<div class="stat-grid">' +
+    '<div class="stat"><b>' + money(revenue) + ' ₽</b><span>Подтверждённая выручка</span></div>' +
+    '<div class="stat"><b>' + money(avg) + ' ₽</b><span>Средний чек</span></div>' +
+    '<div class="stat"><b>' + active.length + '</b><span>Актуальных заявок</span></div>' +
+    '<div class="stat"><b>' + guests + '</b><span>Гостей в заявках</span></div>' +
+    '</div>' +
+    '<div class="adm-box"><h4><i class="fa-solid fa-chart-simple"></i> Выручка за 7 дней</h4>' +
+    '<div class="bars">' + days.map((d,i) => {
+      const h = Math.max(4, Math.round(sums[i] / max * 112));
+      const lbl = d.slice(8,10) + '.' + d.slice(5,7);
+      return '<div class="bar-col"><div class="bar" style="height:' + h + 'px"></div><span>' + lbl + '</span></div>';
+    }).join('') + '</div></div>' +
+    '<div class="adm-box"><h4><i class="fa-solid fa-fire"></i> Популярные услуги</h4>' +
+    (tops.length ? tops.map(t => {
+      const s = svc(t.id);
+      return '<div class="set-row"><b>' + esc(s ? s.title : t.id) + '</b><span>' + t.n + ' заявок</span></div>';
+    }).join('') : '<div class="adm-empty">Пока нет данных.</div>') +
+    '</div>';
+}
+
+/* ===================== ADMIN: STAFF ===================== */
+function fillRoleSelect(){
+  const sel = $('#staffRole');
+  if(!sel || !CURRENT) return;
+  const opts = ROLE_OPTIONS.filter(o => canManageRole(CURRENT.role, o[0]));
+  sel.innerHTML = opts.map(o => '<option value="' + o[0] + '">' + o[1] + '</option>').join('');
+  if(CURRENT.role !== 'owner'){
+    const form = $('#staffForm');
+    if(form) form.hidden = true;
+  }
+}
+function renderAdmStaff(){
+  const box = $('#admStaffList');
+  if(!box) return;
+  const canEdit = CURRENT && CURRENT.role === 'owner';
+  box.innerHTML = staff.map(s => {
+    const hw = s.hwid ? '<span class="hwid-tag"><i class="fa-solid fa-link"></i> ' + esc(s.hwid) + '</span>'
+      : '<span class="hwid-tag is-off"><i class="fa-solid fa-link-slash"></i> не привязано</span>';
+    const acts = canEdit ? (
+      '<div class="adm-acts">' +
+      '<button class="btn btn-sm btn-ghost" type="button" data-staff-pin="' + esc(s.id) + '">Сменить пароль</button>' +
+      '<button class="btn btn-sm btn-ghost" type="button" data-staff-hwid="' + esc(s.id) + '">Сбросить HWID</button>' +
+      '<button class="btn btn-sm btn-danger" type="button" data-staff-del="' + esc(s.id) + '">Удалить</button>' +
+      '</div>') : '';
+    return '<div class="staff-row">' +
+      '<div class="sr-main"><b>' + esc(s.name || s.login) + '</b>' +
+      '<span>' + esc(s.login) + ' · ' + esc(s.email || '—') + ' · ' + esc(s.phone || '—') + '</span></div>' +
+      '<span class="role-pill">' + esc(ROLE_LABEL[s.role] || s.role) + '</span>' + hw + acts + '</div>';
+  }).join('');
+}
+function addStaff(ev){
+  if(ev) ev.preventDefault();
+  const msg = $('#staffMsg');
+  const setMsg = (m, ok) => { if(msg) msg.innerHTML = m ? '<div class="' + (ok ? 'msg-ok' : 'msg-err') + '">' + esc(m) + '</div>' : ''; };
+  if(!CURRENT || CURRENT.role !== 'owner') return;
+  const login = String(($('#staffLogin') || {}).value || '').trim();
+  const role = String(($('#staffRole') || {}).value || 'admin');
+  const name = String(($('#staffName') || {}).value || '').trim();
+  const pin = String(($('#staffPin') || {}).value || '');
+  const email = String(($('#staffEmail') || {}).value || '').trim();
+  const phone = formatRuPhone(String(($('#staffPhone') || {}).value || ''));
+
+  if(!login) return setMsg('Укажите логин.');
+  if(findStaffByLogin(login)) return setMsg('Такой логин уже занят.');
+  if(!validSecret(pin)) return setMsg('Пароль — не меньше 6 символов.');
+  if(!canManageRole(CURRENT.role, role)) return setMsg('Недостаточно прав для этой роли.');
+  if(!name) return setMsg('Укажите имя.');
+
+  staff.push(normalizeStaff({
+    id:'s-' + Date.now(), login:login, aliases:[login.toLowerCase()], role:role, pin:pin,
+    name:name, email:email, phone:phone, hwid:''
+  }));
+  saveStaff();
+  renderAdmStaff();
+  const form = $('#staffForm'); if(form) form.reset();
+  fillRoleSelect();
+  setMsg('Сотрудник добавлен.', true);
+  toast('Сотрудник добавлен');
+}
+function showPinBlock(id){
+  if(!CURRENT || CURRENT.role !== 'owner') return;
+  const st = staff.find(s => s.id === id);
+  if(!st) return;
+  const block = $('#staffPinBlock');
+  if(block) block.hidden = false;
+  const who = $('#staffPinWho'); if(who) who.textContent = st.name || st.login;
+  const inp = $('#staffPinInput'); if(inp) inp.value = '';
+  const msg = $('#staffPinMsg'); if(msg) msg.innerHTML = '';
+  block.dataset.target = id;
+  if(inp) inp.focus();
+}
+function saveStaffPin(){
+  const block = $('#staffPinBlock');
+  if(!block) return;
+  const id = block.dataset.target;
+  const st = staff.find(s => s.id === id);
+  const inp = $('#staffPinInput');
+  const msg = $('#staffPinMsg');
+  const val = String((inp && inp.value) || '');
+  if(!st) return;
+  if(!validSecret(val)){ if(msg) msg.innerHTML = '<div class="msg-err">Пароль — не меньше 6 символов.</div>'; return; }
+  st.pin = val;
+  saveStaff();
+  block.hidden = true;
+  toast('Пароль обновлён');
+}
+function resetHwidDeleg(id){
+  if(!CURRENT || CURRENT.role !== 'owner') return;
+  const st = staff.find(s => s.id === id);
+  if(!st) return;
+  st.hwid = '';
+  saveStaff();
+  renderAdmStaff();
+  toast('Привязка устройства сброшена');
+}
+function delStaff(id){
+  if(!CURRENT || CURRENT.role !== 'owner') return;
+  const st = staff.find(s => s.id === id);
+  if(!st) return;
+  if(CURRENT.id === id) return toast('Нельзя удалить свой аккаунт');
+  const owners = staff.filter(s => s.role === 'owner').length;
+  if(st.role === 'owner' && owners <= 1) return toast('Нельзя удалить последнего владельца');
+  if(!confirm('Удалить сотрудника ' + (st.name || st.login) + '?')) return;
+  staff = staff.filter(s => s.id !== id);
+  saveStaff();
+  renderAdmStaff();
+  toast('Сотрудник удалён');
+}
+
+/* ===================== ADMIN: SITE ===================== */
+function renderSiteTab(){
+  const secBox = $('#siteSections');
+  if(secBox){
+    secBox.innerHTML = SITE_SECTIONS.map(([k, label]) => {
+      const on = content && content.sections ? content.sections[k] !== false : true;
+      return '<label class="site-sec-row"><input type="checkbox" data-site-section="' + k + '"' + (on ? ' checked' : '') + '> ' + esc(label) + '</label>';
+    }).join('');
+  }
+  const pe = $('#priceEditor');
+  if(pe){
+    let html = '';
+    SERVICES.concat(EXTRAS).forEach(s => {
+      s.durs.forEach(d => {
+        html += '<div class="pe-row" data-pe-row="' + s.id + '|' + d.id + '">' +
+          '<span>' + esc(s.title) + ' — ' + esc(d.label) + '</span>' +
+          '<input type="number" min="0" step="10" data-pe="' + s.id + '|' + d.id + '|wd" value="' + Number(d.wd) + '">' +
+          '<input type="number" min="0" step="10" data-pe="' + s.id + '|' + d.id + '|we" value="' + Number(d.we) + '">' +
+          '</div>';
+      });
+    });
+    pe.innerHTML = html;
+  }
+  renderCustomPrices();
+}
+function renderCustomPrices(){
+  const box = $('#cpList');
+  if(!box) return;
+  const list = (content && Array.isArray(content.customPrices)) ? content.customPrices : [];
+  box.innerHTML = list.length ? list.map((c, i) =>
+    '<div class="adm-list-row"><div class="lr-top"><b>' + esc(c.title) + '</b>' +
+    '<span style="margin-left:auto;font-family:var(--f1);font-size:14px">' + money(c.price) + ' ₽</span>' +
+    '<button class="btn btn-sm btn-ghost" type="button" data-cp-del="' + i + '">Удалить</button></div>' +
+    (c.note ? '<div class="lr-meta">' + esc(c.note) + '</div>' : '') + '</div>'
+  ).join('') : '<div class="adm-empty">Своих ценников пока нет.</div>';
+}
+function addCustomPrice(ev){
+  if(ev) ev.preventDefault();
+  const title = String(($('#cpTitle') || {}).value || '').trim();
+  const price = Number(($('#cpPrice') || {}).value || 0);
+  const note = String(($('#cpNote') || {}).value || '').trim();
+  if(!title) return toast('Укажите название');
+  if(!(price >= 0)) return toast('Укажите цену');
+  if(!content) content = defaultContent();
+  if(!Array.isArray(content.customPrices)) content.customPrices = [];
+  content.customPrices.push({title:title, price:price, note:note});
+  saveContent();
+  renderCustomPrices();
+  const f = $('#cpForm'); if(f) f.reset();
+  renderBoard();
+  toast('Ценник добавлен');
+}
+function delCustomPrice(i){
+  if(!content || !Array.isArray(content.customPrices)) return;
+  if(!(i >= 0 && i < content.customPrices.length)) return;
+  content.customPrices.splice(i, 1);
+  saveContent();
+  renderCustomPrices();
+  renderBoard();
+  toast('Ценник удалён');
+}
+function saveSite(){
+  const msg = $('#siteMsg');
+  const setMsg = (m, ok) => { if(msg) msg.innerHTML = m ? '<div class="' + (ok ? 'msg-ok' : 'msg-err') + '">' + esc(m) + '</div>' : ''; };
+  if(!content) content = defaultContent();
+  content.sections = content.sections || {};
+  $$('[data-site-section]').forEach(cb => { content.sections[cb.dataset.siteSection] = !!cb.checked; });
+  content.prices = content.prices || {};
+  $$('[data-pe]').forEach(inp => {
+    const p = String(inp.dataset.pe || '').split('|');
+    const sid = p[0], did = p[1], kind = p[2];
+    if(!sid || !did || !kind) return;
+    const v = Number(inp.value);
+    if(!Number.isFinite(v) || v < 0) return;
+    const key = sid + '|' + did;
+    if(!content.prices[key]) content.prices[key] = {};
+    content.prices[key][kind] = v;
+  });
+  saveContent();
+  applyStoredPrices();
+  applyContent();
+  renderBoard();
+  setMsg('Изменения сохранены.', true);
+  toast('Сайт обновлён');
+}
+
+/* ===================== ADMIN: SETTINGS ===================== */
+function renderSettings(){
+  const who = $('#pwWho');
+  if(who) who.textContent = CURRENT ? ((CURRENT.name || CURRENT.login) + ' · ' + (ROLE_LABEL[CURRENT.role] || CURRENT.role)) : '—';
+  const m = $('#setMsg'); if(m) m.innerHTML = '';
+}
+function savePw(ev){
+  if(ev) ev.preventDefault();
+  const msg = $('#pwMsg');
+  const setMsg = (m, ok) => { if(msg) msg.innerHTML = m ? '<div class="' + (ok ? 'msg-ok' : 'msg-err') + '">' + esc(m) + '</div>' : ''; };
+  if(!CURRENT) return;
+  const oldEl = $('#pwOld'), newEl = $('#pwNew');
+  const oldV = String((oldEl && oldEl.value) || '');
+  const newV = String((newEl && newEl.value) || '');
+  if(!secretMatches(CURRENT, oldV)) return setMsg('Текущий пароль неверный.');
+  if(!validSecret(newV)) return setMsg('Новый пароль — не меньше 6 символов.');
+  CURRENT.pin = newV;
+  saveStaff();
+  if(oldEl) oldEl.value = '';
+  if(newEl) newEl.value = '';
+  setMsg('Пароль изменён.', true);
+  toast('Пароль изменён');
+}
+
+/* ===================== EXPORT / IMPORT ===================== */
+function download(filename, text, mime){
+  const blob = new Blob([text], {type: mime || 'text/plain;charset=utf-8'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { a.remove(); URL.revokeObjectURL(url); }, 400);
+}
+function exportCsv(){
+  if(!CURRENT) return;
+  const rows = filteredBookings();
+  const head = ['Дата','Время','ФИО','Гостей','Телефон','Услуги','Длительность','Стоимость','Статус','Создана'];
+  const lines = [head.join(';')].concat(rows.map(b => {
+    const durs = (b.items || []).map(it => { const s = svc(it.sid), d = durOf(s, it.dur); return d ? d.label : ''; }).filter(Boolean).join(', ');
+    return [
+      b.date, b.time, b.name, b.guests, b.phone, itemsText(b), durs, b.total,
+      ST_LABEL[b.status] || b.status, String(b.createdAt || '').slice(0, 19).replace('T',' ')
+    ].map(v => String(v == null ? '' : v).replace(/;/g, ',')).join(';');
+  }));
+  download('zayavki-nebo-' + todayISO() + '.csv', '\ufeff' + lines.join('\r\n'), 'text/csv;charset=utf-8');
+  toast('CSV скачан');
+}
+function exportJson(){
+  if(!CURRENT || CURRENT.role !== 'owner') return;
+  download('nebo-zayavki-' + todayISO() + '.json',
+    JSON.stringify({exportedAt:new Date().toISOString(), bookings:bookings, staff:staff.map(s => ({id:s.id, login:s.login, role:s.role, name:s.name, email:s.email, phone:s.phone}))}, null, 2),
+    'application/json');
+  toast('Резервная копия скачана');
+}
+function importJsonFile(file){
+  if(!file || !CURRENT || CURRENT.role !== 'owner') return;
+  const r = new FileReader();
+  r.onload = safe(() => {
+    const data = JSON.parse(String(r.result || '{}'));
+    const arr = Array.isArray(data) ? data : (Array.isArray(data.bookings) ? data.bookings : []);
+    let added = 0;
+    arr.map(normalizeBooking).filter(Boolean).forEach(b => {
+      if(!bookings.some(x => x.id === b.id)){ bookings.push(b); added++; }
+    });
+    saveBookings();
+    if(CURRENT){ renderAdmCal(); renderAdmDay(); renderAdmList(); if(tabAllowed('reports')) renderAdmReports(); }
+    toast('Импортировано заявок: ' + added);
+  });
+  r.onerror = () => toast('Не удалось прочитать файл');
+  r.readAsText(file);
+}
+function resetDemoData(){
+  if(!CURRENT || CURRENT.role !== 'owner') return;
+  if(!confirm('Сбросить заявки и вернуть демо-пример?')) return;
+  try{
+    localStorage.removeItem(STORAGE_KEY);
+    localStorage.removeItem(SEED_KEY);
+  }catch(e){}
+  bookings = [];
+  seedDemo();
+  renderAdmCal(); renderAdmDay(); renderAdmList();
+  toast('Демо-данные восстановлены');
+}
+
+/* ===================== FAQ ===================== */
+function initFaq(){
+  const list = $('#faqList');
+  if(!list) return;
+  list.addEventListener('click', safe(function(ev){
+    const q = ev.target.closest('.faq-q');
+    if(!q) return;
+    const item = q.closest('.faq-item');
+    if(!item) return;
+    const isOpen = item.classList.contains('is-open');
+    $$('.faq-item', list).forEach(it => {
+      if(it === item) return;
+      it.classList.remove('is-open');
+      const b = $('.faq-q', it); if(b) b.setAttribute('aria-expanded', 'false');
+    });
+    item.classList.toggle('is-open', !isOpen);
+    q.setAttribute('aria-expanded', !isOpen ? 'true' : 'false');
+  }));
+}
+
+/* ===================== HEADER / NAV ===================== */
+function closeNav(){
+  const nav = $('#nav'), tg = $('#navToggle');
+  if(nav) nav.classList.remove('is-open');
+  if(tg){ tg.classList.remove('is-active'); tg.setAttribute('aria-expanded', 'false'); }
+}
+function initHeader(){
+  const hdr = $('#header');
+  const tg = $('#navToggle');
+  if(tg){
+    tg.addEventListener('click', safe(function(){
+      const nav = $('#nav');
+      if(!nav) return;
+      const on = !nav.classList.contains('is-open');
+      nav.classList.toggle('is-open', on);
+      tg.classList.toggle('is-active', on);
+      tg.setAttribute('aria-expanded', on ? 'true' : 'false');
+    }));
+  }
+  const onScroll = safe(function(){
+    if(hdr) hdr.classList.toggle('is-stuck', window.scrollY > 8);
+  });
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  document.addEventListener('click', safe(function(ev){
+    const nav = $('#nav');
+    if(nav && nav.classList.contains('is-open') && !ev.target.closest('#nav') && !ev.target.closest('#navToggle')) closeNav();
+  }));
+}
+
+/* ===================== MARQUEE ===================== */
+let marqueeTimer = null;
+function measureMarquee(){
+  const track = $('.marquee-track');
+  if(!track) return false;
+  const seq = $('.marquee-seq', track);
+  if(!seq) return false;
+  const w = seq.getBoundingClientRect().width;
+  if(!w) return false;
+  const speed = Math.max(40, Math.min(80, 40 + w * 0.02));
+  const dur = Math.max(12, w / speed);
+  track.style.setProperty('--marquee-dur', dur.toFixed(2) + 's');
+  return true;
+}
+function initMarquee(){
+  if(measureMarquee()) return;
+  let tries = 0;
+  if(marqueeTimer) clearInterval(marqueeTimer);
+  marqueeTimer = setInterval(function(){
+    tries++;
+    if(measureMarquee() || tries > 30) clearInterval(marqueeTimer);
+  }, 250);
+}
+function scheduleMarquee(){
+  if(marqueeTimer) clearInterval(marqueeTimer);
+  setTimeout(safe(initMarquee), 220);
+}
+
+/* ===================== RAILS ===================== */
+function initRails(){
+  const arts = $$('.side-art');
+  if(!arts.length) return;
+  let units = [];
+  function measure(){
+    units = arts.map(a => {
+      const seq = $('.rail-seq', a);
+      return seq ? seq.getBoundingClientRect().height : 0;
+    });
+  }
+  function upd(){
+    const y = window.scrollY || 0;
+    arts.forEach((a, i) => {
+      const u = units[i];
+      if(!u) return;
+      const off = (y * 0.42) % u;
+      a.style.setProperty('--rail', (-off).toFixed(1) + 'px');
+    });
+  }
+  measure();
+  upd();
+  let ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    requestAnimationFrame(function(){ ticking = false; upd(); });
+  }, {passive:true});
+  window.addEventListener('resize', safe(function(){ measure(); upd(); }));
+  window.addEventListener('pointermove', safe(function(ev){
+    arts.forEach(a => {
+      const r = a.getBoundingClientRect();
+      const near = ev.clientX < r.right + 60 && ev.clientX > r.left - 60;
+      a.classList.toggle('is-hot', near);
+    });
+  }), {passive:true});
+}
+
+/* ===================== GLOW / REVEAL / COUNTERS ===================== */
+function initGlow(){
+  const g = $('#cursorGlow');
+  if(!g) return;
+  if(window.matchMedia('(hover: none)').matches) return;
+  let raf = null, tx = 0, ty = 0;
+  window.addEventListener('pointermove', function(ev){
+    tx = ev.clientX; ty = ev.clientY;
+    g.style.opacity = '1';
+    if(raf) return;
+    raf = requestAnimationFrame(function(){
+      raf = null;
+      g.style.transform = 'translate3d(' + (tx - 140) + 'px,' + (ty - 140) + 'px,0)';
+    });
+  }, {passive:true});
+  document.addEventListener('pointerleave', function(){ g.style.opacity = '0'; });
+}
+function initReveal(){
+  const els = $$('.reveal');
+  if(!els.length) return;
+  if(reduced() || !('IntersectionObserver' in window)){
+    els.forEach(el => el.classList.add('is-in'));
+    return;
+  }
+  const io = new IntersectionObserver(function(entries){
+    entries.forEach(en => {
+      if(en.isIntersecting){ en.target.classList.add('is-in'); io.unobserve(en.target); }
+    });
+  }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  els.forEach(el => io.observe(el));
+}
+function initCounters(){
+  const els = $$('[data-count]');
+  if(!els.length) return;
+  const run = (el) => {
+    const target = Number(el.dataset.count || 0);
+    if(!target) return;
+    if(reduced()){ el.textContent = money(target); return; }
+    const dur = 1100;
+    const start = performance.now();
+    const step = (now) => {
+      const p = Math.min(1, (now - start) / dur);
+      const ease = 1 - Math.pow(1 - p, 3);
+      el.textContent = money(Math.round(target * ease));
+      if(p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  if(!('IntersectionObserver' in window)){ els.forEach(run); return; }
+  const io = new IntersectionObserver(function(entries){
+    entries.forEach(en => { if(en.isIntersecting){ run(en.target); io.unobserve(en.target); } });
+  }, {threshold:.4});
+  els.forEach(el => io.observe(el));
+}
+
+/* ===================== OPEN STATUS ===================== */
+function tickOpen(){
+  const box = $('#openStatus'), txt = $('#openText');
+  if(!box || !txt) return;
+  const now = new Date();
+  const m = now.getHours() * 60 + now.getMinutes();
+  const open = m >= OPEN_MIN && m < CLOSE_MIN;
+  box.classList.toggle('is-closed', !open);
+  txt.textContent = open ? 'Открыто до 21:00' : 'Закрыто · откроемся в 10:00';
+}
+function tickHappy(){
+  const box = $('#happyTimer'), lab = $('#happyLabel');
+  if(!box || !lab) return;
+  const now = new Date();
+  const m = now.getHours() * 60 + now.getMinutes();
+  let targetToday = null;
+  for(let i=0;i<TIME_SLOTS.length;i++){
+    const p = TIME_SLOTS[i].split(':');
+    const mm = Number(p[0])*60 + Number(p[1]);
+    if(mm - m >= LEAD_MIN){ targetToday = TIME_SLOTS[i]; break; }
+  }
+  let label = 'Ближайший старт';
+  let value = '';
+  if(targetToday){
+    const p = targetToday.split(':');
+    const t = new Date(now.getFullYear(), now.getMonth(), now.getDate(), Number(p[0]), Number(p[1]), 0, 0);
+    value = targetToday + ' · ' + humanDiff(t.getTime() - now.getTime());
+  } else {
+    label = 'Завтра первый старт';
+    value = TIME_SLOTS[0];
+  }
+  lab.textContent = label;
+  box.textContent = value;
+}
+function humanDiff(ms){
+  if(ms < 0) return 'уже идёт';
+  const min = Math.round(ms / 60000);
+  if(min < 60) return 'через ' + min + ' мин';
+  const h = Math.floor(min / 60);
+  const rest = min % 60;
+  return 'через ' + h + ' ч' + (rest ? ' ' + rest + ' мин' : '');
+}
+
+/* ===================== MISC ===================== */
+function initYear(){
+  const y = $('#year');
+  if(y) y.textContent = String(new Date().getFullYear());
+}
+function syncAppHeight(){
+  const vv = window.visualViewport;
+  const h = vv ? vv.height : window.innerHeight;
+  const w = vv ? vv.width : window.innerWidth;
+  document.documentElement.style.setProperty('--app-h', Math.round(h) + 'px');
+  document.documentElement.style.setProperty('--app-w', Math.round(w) + 'px');
+}
+function initVk(){
+  // Логотип теперь векторный (#logoMark); аватар группы ВК не требуется.
+}
+
+/* ===================== BINDINGS ===================== */
+function initBindings(){
+  /* кнопки брони — capture, чтобы работали всегда */
+  document.addEventListener('click', safe(function(ev){
+    const trig = ev.target.closest('[data-open-booking],[data-bk-sid]');
+    if(!trig) return;
+    ev.preventDefault();
+    const preset = trig.getAttribute('data-open-booking') || '';
+    const sid = trig.getAttribute('data-bk-sid') || '';
+    const dur = trig.getAttribute('data-bk-dur') || '';
+    openBooking(preset, sid, dur);
+  }), true);
+
+  /* закрытие модалок / политика */
+  document.addEventListener('click', safe(function(ev){
+    const c = ev.target.closest('[data-close-modal]');
+    if(c){
+      const ov = c.closest('.overlay');
+      if(ov) closeModal(ov.id);
+      return;
+    }
+    const pr = ev.target.closest('[data-open-privacy]');
+    if(pr){
+      ev.preventDefault();
+      openModal('privacyModal');
+      return;
+    }
+    if(ev.target.classList && ev.target.classList.contains('overlay')) closeModal(ev.target.id);
+  }));
+
+  /* делегированные клики в брони, админке, сбросе */
+  document.addEventListener('click', safe(function(ev){
+    const durBtn = ev.target.closest('[data-dur]');
+    if(durBtn){
+      const p = String(durBtn.dataset.dur || '').split('|');
+      toggleDur(p[0], p[1]);
+      return;
+    }
+    const gBtn = ev.target.closest('[data-g]');
+    if(gBtn){ setGuests(Number(gBtn.dataset.g || 1)); return; }
+
+    const rm = ev.target.closest('[data-bk-rm]');
+    if(rm){ removeItem(Number(rm.dataset.bkRm)); return; }
+
+    const dBtn = ev.target.closest('[data-bk-date]');
+    if(dBtn){ selectDate(dBtn.dataset.bkDate); return; }
+
+    const tBtn = ev.target.closest('[data-bk-time]');
+    if(tBtn){ selectTime(tBtn.dataset.bkTime); return; }
+
+    const tabBtn = ev.target.closest('[data-adm-tab]');
+    if(tabBtn){ setAdmTab(tabBtn.dataset.admTab); return; }
+
+    const dayBtn = ev.target.closest('[data-adm-day]');
+    if(dayBtn){ adminState.day = dayBtn.dataset.admDay; renderAdmCal(); renderAdmDay(); return; }
+
+    const actBtn = ev.target.closest('[data-adm-act]');
+    if(actBtn){
+      const p = String(actBtn.dataset.admAct || '').split('|');
+      admAct(p[0], p[1]);
+      return;
+    }
+
+    const sPin = ev.target.closest('[data-staff-pin]');
+    if(sPin){ showPinBlock(sPin.dataset.staffPin); return; }
+
+    const sHw = ev.target.closest('[data-staff-hwid]');
+    if(sHw){ resetHwidDeleg(sHw.dataset.staffHwid); return; }
+
+    const sDel = ev.target.closest('[data-staff-del]');
+    if(sDel){ delStaff(sDel.dataset.staffDel); return; }
+
+    const cpDel = ev.target.closest('[data-cp-del]');
+    if(cpDel){ delCustomPrice(Number(cpDel.dataset.cpDel)); return; }
+
+    const siteSave = ev.target.closest('[data-site-save]');
+    if(siteSave){ saveSite(); return; }
+
+    const rstAct = ev.target.closest('[data-rst-act]');
+    if(rstAct){
+      const a = rstAct.dataset.rstAct;
+      if(a === 'send') rstSend();
+      else if(a === 'verify') rstVerify();
+      else if(a === 'save') rstSave();
+      return;
+    }
+    const rstBack = ev.target.closest('[data-rst-back]');
+    if(rstBack){ showRstStep(1); return; }
+  }));
+
+  document.addEventListener('change', safe(function(ev){
+    const cb = ev.target.closest('[data-site-section]');
+    if(cb) return;
+    const sec = ev.target.closest('[data-pe]');
+    if(sec) return;
+  }));
+
+  /* якоря и переключение страниц */
+  document.addEventListener('click', safe(function(ev){
+    const a = ev.target.closest('a[href]');
+    if(!a) return;
+    const href = a.getAttribute('href') || '';
+    if(href.charAt(0) !== '#' || href === '#') return;
+    if(a.hasAttribute('data-page-link')){
+      ev.preventDefault();
+      showPage(a.dataset.pageLink === 'services' ? 'services' : 'home');
+      return;
+    }
+    if(a.hasAttribute('data-open-privacy')) return;
+    if(href === '#uslugi'){
+      ev.preventDefault();
+      showPage('services');
+      return;
+    }
+    const id = href.slice(1);
+    const target = document.getElementById(id);
+    if(!target) return;
+    ev.preventDefault();
+    if(a.closest('#nav')) closeNav();
+    const isHome = target.closest('main[data-page="home"]');
+    if(isHome && $('#pageHome') && $('#pageHome').hidden) showPage('home', {scroll:false, silent:true});
+    const top = target.getBoundingClientRect().top + window.scrollY - (window.innerWidth > 1100 ? 96 : 76);
+    window.scrollTo({top:Math.max(0, top), behavior: reduced() ? 'auto' : 'smooth'});
+  }));
+
+  /* поле имени: только буквы, максимум 9 */
+  const nm = $('#bkName');
+  if(nm){
+    nm.addEventListener('input', safe(function(){
+      const clean = cleanName(nm.value);
+      if(clean !== nm.value) nm.value = clean;
+    }));
+  }
+
+  /* телефон */
+  const ph = $('#bkPhone');
+  if(ph){
+    ph.addEventListener('focus', safe(function(){ if(!ph.value) ph.value = '+7 ('; }));
+    ph.addEventListener('input', safe(function(){ ph.value = formatRuPhone(ph.value); }));
+    ph.addEventListener('blur', safe(function(){ handlePhoneBlur(ph); }));
+  }
+  const lu = $('#loginUser');
+  if(lu){
+    lu.addEventListener('blur', safe(function(){
+      const d = digitsOf(lu.value);
+      if(d.length >= 6 && /^[0-9+()\s-]+$/.test(lu.value)) lu.value = formatRuPhone(lu.value);
+    }));
+  }
+
+  /* кнопки брони */
+  on('#bkNext', 'click', goNext);
+  on('#bkBack', 'click', goBack);
+  on('#bkSubmit', 'click', submitBooking);
+  on('#bkCalPrev', 'click', function(){
+    bk.month = new Date(bk.month.getFullYear(), bk.month.getMonth() - 1, 1);
+    renderCal();
+  });
+  on('#bkCalNext', 'click', function(){
+    bk.month = new Date(bk.month.getFullYear(), bk.month.getMonth() + 1, 1);
+    renderCal();
+  });
+  on('#adminFab2', 'click', openAdminLogin);
+  on('#adminLoginForm', 'submit', handleLogin);
+  on('#forgotLink', 'click', openReset);
+  on('#admCalPrev', 'click', function(){
+    adminState.month = new Date(adminState.month.getFullYear(), adminState.month.getMonth() - 1, 1);
+    renderAdmCal();
+  });
+  on('#admCalNext', 'click', function(){
+    adminState.month = new Date(adminState.month.getFullYear(), adminState.month.getMonth() + 1, 1);
+    renderAdmCal();
+  });
+  on('#admCalToday', 'click', function(){
+    const t = new Date();
+    adminState.month = new Date(t.getFullYear(), t.getMonth(), 1);
+    adminState.day = todayISO();
+    renderAdmCal();
+    renderAdmDay();
+  });
+  on('#admClose', 'click', function(){ closeModal('adminPanel'); });
+  on('#admLogout', 'click', logout);
+  on('#staffForm', 'submit', addStaff);
+  on('#staffPinSave', 'click', saveStaffPin);
+  on('#staffPinCancel', 'click', function(){
+    const b = $('#staffPinBlock'); if(b) b.hidden = true;
+  });
+  on('#pwForm', 'submit', savePw);
+  on('#exportCsv', 'click', exportCsv);
+  on('#exportJson', 'click', exportJson);
+  on('#exportJson2', 'click', exportJson);
+  on('#importJsonBtn', 'click', function(){
+    const f = $('#admImportJson'); if(f) f.click();
+  });
+  const imp = $('#admImportJson');
+  if(imp) imp.addEventListener('change', safe(function(){
+    if(imp.files && imp.files[0]) importJsonFile(imp.files[0]);
+    imp.value = '';
+  }));
+  on('#cpForm', 'submit', addCustomPrice);
+  on('#resetDemo', 'click', resetDemoData);
+  on('#admSearch', 'input', function(ev){ adminState.search = ev.target.value || ''; renderAdmList(); });
+  const flt = $('#admFilter');
+  if(flt) flt.addEventListener('change', safe(function(){ adminState.filter = flt.value || 'all'; renderAdmList(); }));
+
+  /* Esc + focus trap */
+  document.addEventListener('keydown', safe(function(ev){
+    if(ev.key === 'Escape'){
+      const ov = anyOpenModal();
+      if(ov){ closeModal(ov.id); return; }
+      closeNav();
+      return;
+    }
+    if(ev.key === 'Tab'){
+      const ov = anyOpenModal();
+      if(!ov) return;
+      const f = $$('button,input,select,textarea,a[href]', ov).filter(el => !el.disabled && el.offsetParent !== null);
+      if(!f.length) return;
+      const first = f[0], last = f[f.length - 1];
+      if(ev.shiftKey && document.activeElement === first){ ev.preventDefault(); last.focus(); }
+      else if(!ev.shiftKey && document.activeElement === last){ ev.preventDefault(); first.focus(); }
+    }
+  }));
+
+  /* меню по клику */
+  $$('#nav a').forEach(a => a.addEventListener('click', safe(closeNav)));
+}
+function on(sel, ev, fn){
+  const el = $(sel);
+  if(!el) return;
+  el.addEventListener(ev, safe(fn));
+}
+
+/* ===================== INIT ===================== */
+function init(){
+  document.documentElement.classList.add('js');
+  syncAppHeight();
+  loadContent();
+  loadStaff();
+  migrateStaff();
+  saveStaff();
+  loadBookings();
+  seedDemo();
+  applyContent();
+  adminState.month = new Date();
+  adminState.day = todayISO();
+  resetBooking();
+  renderTariffPicker();
+  ensureGuests();
+  fillGuests();
+  renderItems();
+  setStep(1);
+  updateSummary();
+  updateActions();
+  initBindings();
+  initHeader();
+  initMarquee();
+  initRails();
+  initGlow();
+  initReveal();
+  initCounters();
+  initYear();
+  tickOpen();
+  tickHappy();
+  hydratePhotos(document);
+  initVk();
+
+  setInterval(safe(tickOpen), 60000);
+  setInterval(safe(tickHappy), 30000);
+
+  if(document.fonts && document.fonts.ready){
+    document.fonts.ready.then(safe(function(){
+      scheduleMarquee();
+      initReveal();
+      initRails();
+    })).catch(function(){});
+  }
+  setTimeout(safe(initMarquee), 600);
+  setInterval(safe(initMarquee), 8000);
+
+  window.addEventListener('resize', safe(function(){ syncAppHeight(); scheduleMarquee(); }));
+  window.addEventListener('orientationchange', safe(function(){ syncAppHeight(); scheduleMarquee(); }));
+  if(window.visualViewport){
+    window.visualViewport.addEventListener('resize', safe(syncAppHeight));
+  }
+  if(location.hash === '#uslugi'){
+    showPage('services', {scroll:false, smooth:false, silent:true});
+  }
+
+  window.NEBO = {
+    services: SERVICES,
+    extras: EXTRAS,
+    bookings: function(){ return loadBookings().slice(); },
+    staff: function(){ return staff.map(function(s){ const c = Object.assign({}, s); c.pin = '***'; return c; }); },
+    content: function(){ return content; },
+    openBooking: openBooking,
+    openAdmin: openAdminLogin,
+    showPage: showPage,
+    art: art,
+    hwid: hwidOf,
+    cleanName: cleanName
+  };
+}
+
+if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', safe(init));
+else safe(init)();
+})();
+</script>
+</body>
+</html>
